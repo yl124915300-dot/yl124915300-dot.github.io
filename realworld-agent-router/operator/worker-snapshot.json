@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-11-28T19:54:31+00:00",
+  "checkedAt": "2026-11-29T07:07:44+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -70,6 +70,46 @@
       "profileUrl": "https://rentahuman.ai/humans/sh3bOBj5orktEp7re9M0"
     },
     {
+      "name": "Victor Hugo Sanchez Ponce",
+      "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
+    },
+    {
+      "name": "Noriel Gómez",
+      "headline": "Motivated College Student with Expertise in Lifeguarding, Customer Service & Administrative Support | Bilingual",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 30,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/QIQYu1RTK6PTcwiwhvSv"
+    },
+    {
+      "name": "ham god",
+      "headline": "Machine Learning Intern | Python, Data Analysis & AI Prototyping",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/u2o2kc5maJVzMZINga4h"
+    },
+    {
+      "name": "Chris Plante",
+      "headline": "Hardware Disassembly & Equipment Maintenance | AI Data Annotator",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/g0azNDRak6Ox9w5JuSCI"
+    },
+    {
       "name": "Mipo",
       "headline": "AI Data Annotator | GIS & Geospatial Data Quality Specialist",
       "city": "New York",
@@ -120,26 +160,6 @@
       "profileUrl": "https://rentahuman.ai/humans/Qkj5ydw8lwS1sasvQn8A"
     },
     {
-      "name": "Victor Hugo Sanchez Ponce",
-      "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
-    },
-    {
-      "name": "ham god",
-      "headline": "Machine Learning Intern | Python, Data Analysis & AI Prototyping",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/u2o2kc5maJVzMZINga4h"
-    },
-    {
       "name": "Stan N.",
       "headline": "",
       "city": "New York",
@@ -158,26 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/687I47CMfEihnoHub9kZ"
-    },
-    {
-      "name": "Omar Boug",
-      "headline": "Computer Vision & Machine Learning | Object Detection with YOLOv11 and PyTorch",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/pEJl5Eu0b8peHMjC7aLU"
-    },
-    {
-      "name": "Steve McDowall",
-      "headline": "Broadcast & Media Engineer, AI-Augmented Automation, Avid & Telestream Expert | 25+ Years Experience",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/NhtcxcrbQHXOVwrPqt9p"
     },
     {
       "name": "Pat Santiago",
@@ -240,6 +240,16 @@
       "profileUrl": "https://rentahuman.ai/humans/Mzb2C5QzJY39zJ136dqP"
     },
     {
+      "name": "Iris Pierre",
+      "headline": "Brand Ambassador | Event Specialist | Commercial & Promotional Model | Dancer",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/1MKpb8gUGkpMKH5qxbTR"
+    },
+    {
       "name": "cristina j",
       "headline": "Student Support & Front Desk Assistant | Library and Retail Customer Service",
       "city": "San Francisco",
@@ -270,16 +280,6 @@
       "profileUrl": "https://rentahuman.ai/humans/fLADbibQ928xReMH9RlL"
     },
     {
-      "name": "Iris Pierre",
-      "headline": "Brand Ambassador | Event Specialist | Commercial & Promotional Model | Dancer",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/1MKpb8gUGkpMKH5qxbTR"
-    },
-    {
       "name": "Edward James",
       "headline": "",
       "city": "San Francisco",
@@ -290,16 +290,6 @@
       "profileUrl": "https://rentahuman.ai/humans/Jc0Zdf3mCCpi8y7fcWnf"
     },
     {
-      "name": "Jessica  Potter",
-      "headline": "SIGN HOLDER AND BRAND AMBASSADOR, Administrative & Personal Assistant | Scheduling, Bookkeeping & Business Support",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
-    },
-    {
       "name": "Michael Patterson",
       "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
       "city": "San Francisco",
@@ -308,6 +298,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
+    },
+    {
+      "name": "Jessica  Potter",
+      "headline": "SIGN HOLDER AND BRAND AMBASSADOR, Administrative & Personal Assistant | Scheduling, Bookkeeping & Business Support",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
     },
     {
       "name": "Yoanna Flores",
@@ -338,6 +338,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/X01oFBJmUNuzYG31jFMT"
+    },
+    {
+      "name": "Matthew Larsen",
+      "headline": "anything you need done",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/VYiTtdRVKszX7mFPu33B"
     },
     {
       "name": "ifeolu",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/pbcbp4WlbYRz1GbdK9Ni"
-    },
-    {
-      "name": "Onwe Abraham Chukwudi",
-      "headline": "Video Annotation & Visual Data Evaluation | Videographer and Editor",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/0a1lB1Gc7NaIKZ3VkO6R"
     },
     {
       "name": "Marvin Risco",
@@ -780,6 +780,16 @@
       "profileUrl": "https://rentahuman.ai/humans/gQ4qvI5UW1r3DqlCjoTQ"
     },
     {
+      "name": "Ruth C",
+      "headline": "QA & Performance Test Engineer | 7+ Years | LoadRunner, Mobile & Telecom Testing",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/wiJeiUlf8Ggdh9Frbc6N"
+    },
+    {
       "name": "Phan Phoansatya",
       "headline": "Legal Research Assistant | Commercial Arbitration, Policy Writing & Project Coordination",
       "city": "Singapore",
@@ -818,16 +828,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/AdkEYpWJAyke5JbgXp8i"
-    },
-    {
-      "name": "Ruth C",
-      "headline": "QA & Performance Test Engineer | 7+ Years | LoadRunner, Mobile & Telecom Testing",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/wiJeiUlf8Ggdh9Frbc6N"
     },
     {
       "name": "chen zeji",
