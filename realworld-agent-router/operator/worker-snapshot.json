@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-11-29T20:23:49+00:00",
+  "checkedAt": "2026-11-30T07:56:08+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -68,6 +68,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/sh3bOBj5orktEp7re9M0"
+    },
+    {
+      "name": "Fathur Romadlan",
+      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 13,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
     },
     {
       "name": "Omar Boug",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/Qkj5ydw8lwS1sasvQn8A"
-    },
-    {
-      "name": "Stan N.",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 12,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
     },
     {
       "name": "Pat Santiago",
@@ -490,6 +490,16 @@
       "profileUrl": "https://rentahuman.ai/humans/qUdKhOA4FefvvUgmV2tw"
     },
     {
+      "name": "Marco Barr",
+      "headline": "Project Coordinator | QA, Sales & Marketing Professional",
+      "city": "Austin",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/UEzwGGroXTVl90DD9Y1Y"
+    },
+    {
       "name": "Natahlia Murphy",
       "headline": "Anything",
       "city": "Austin",
@@ -518,16 +528,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/0lZTUvefL00cUCUCLi3X"
-    },
-    {
-      "name": "Marco Barr",
-      "headline": "Project Coordinator | QA, Sales & Marketing Professional",
-      "city": "Austin",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/UEzwGGroXTVl90DD9Y1Y"
     },
     {
       "name": "Matthew Brice",
@@ -780,6 +780,16 @@
       "profileUrl": "https://rentahuman.ai/humans/gQ4qvI5UW1r3DqlCjoTQ"
     },
     {
+      "name": "LEIYUN LAU",
+      "headline": "Software testing, writing & editing, translation (EN/ZH) — Singapore, remote",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/cfLJtHerXyxkrnE8nd43"
+    },
+    {
       "name": "Cat",
       "headline": "Full-Stack & AI Engineer | React, Node.js, Flutter & RAG",
       "city": "Singapore",
@@ -918,16 +928,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/1L9SyBmvOYd35jp9Hdyg"
-    },
-    {
-      "name": "Tyler HUO",
-      "headline": "IT & AI Student | Python, SwiftUI, LLM Applications & Project Leadership",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 10,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/KfKx4KBoh1g7QRiv510a"
     }
   ],
   "errors": []
