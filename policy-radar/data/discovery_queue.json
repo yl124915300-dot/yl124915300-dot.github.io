@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_searched_utc": "2026-11-29T15:30:13Z",
+  "last_searched_utc": "2026-11-30T19:06:29Z",
   "purpose": "Discovery queue, not verified policy or eligibility advice",
-  "from_date": "2026-10-15",
+  "from_date": "2026-10-16",
   "queries": [
     {
       "topic": "warm-home-discount",
@@ -26,19 +26,32 @@
     }
   ],
   "failed_queries": [],
-  "candidate_count": 5,
+  "candidate_count": 6,
   "candidates": [
+    {
+      "official_url": "https://www.gov.uk/guidance/apply-to-claim-compensation-for-childcare-service-issues",
+      "title": "Apply to claim compensation for Childcare service issues",
+      "description": "Apply for compensation if you’ve been unable to access Tax-Free Childcare or free childcare for working parents because of technical issues.",
+      "published_at": "2026-11-30T10:37:34Z",
+      "format": "detailed_guide",
+      "matched_topics": [
+        "childcare"
+      ],
+      "first_seen_utc": "2026-11-30T19:06:29Z",
+      "last_seen_utc": "2026-11-30T19:06:29Z",
+      "review_status": "needs_human_review"
+    },
     {
       "official_url": "https://www.gov.uk/government/statistics/tax-free-childcare-statistics-september-2026",
       "title": "Tax-Free Childcare Statistics September 2026",
       "description": "These statistics provide information about families using Tax-Free Childcare",
-      "published_at": "2026-11-25T09:30:08Z",
+      "published_at": "2026-11-30T09:19:19Z",
       "format": "official_statistics",
       "matched_topics": [
         "childcare"
       ],
       "first_seen_utc": "2026-11-25T17:10:37Z",
-      "last_seen_utc": "2026-11-29T15:30:13Z",
+      "last_seen_utc": "2026-11-30T19:06:29Z",
       "review_status": "needs_human_review"
     },
     {
@@ -51,7 +64,7 @@
         "warm-home-discount"
       ],
       "first_seen_utc": "2026-11-23T18:02:08Z",
-      "last_seen_utc": "2026-11-29T15:30:13Z",
+      "last_seen_utc": "2026-11-30T19:06:29Z",
       "review_status": "needs_human_review"
     },
     {
@@ -64,7 +77,7 @@
         "warm-home-discount"
       ],
       "first_seen_utc": "2026-11-17T10:03:44Z",
-      "last_seen_utc": "2026-11-29T15:30:13Z",
+      "last_seen_utc": "2026-11-30T19:06:29Z",
       "review_status": "approved_rss"
     },
     {
@@ -77,7 +90,7 @@
         "childcare"
       ],
       "first_seen_utc": "2026-11-17T10:03:44Z",
-      "last_seen_utc": "2026-11-29T15:30:13Z",
+      "last_seen_utc": "2026-11-30T19:06:29Z",
       "review_status": "needs_human_review"
     },
     {
