@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-01T01:48:26+00:00",
+  "checkedAt": "2026-12-02T02:02:53+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -60,6 +60,66 @@
       "profileUrl": "https://rentahuman.ai/humans/kxAb52Z4wCLDFjVDZ7p1"
     },
     {
+      "name": "Jiahui Chen",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/hJInjaLAYx087AFWNgSt"
+    },
+    {
+      "name": "Monica Porras",
+      "headline": "Notary & Paralegal",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 75,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/yqh7YabVJuae0WjxKLrQ"
+    },
+    {
+      "name": "omar boug",
+      "headline": "Computer Vision & IT Engineer | Python, PyTorch, YOLOv11",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/H3fBoXSIXPoFXsESbbdM"
+    },
+    {
+      "name": "Cookie Ho",
+      "headline": "Computing Graduate Student | Unity Games & TikTok and Douyin Effects",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Ta9pYyY4JryWaPhs79Z8"
+    },
+    {
+      "name": "Fathur Romadlan",
+      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 13,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
+    },
+    {
+      "name": "Bonifus Muchoki",
+      "headline": "English & Swahili AI Data Trainer | Multimodal Annotation & Model Evaluation",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/IiyEe5dPRizRGHuLwynC"
+    },
+    {
       "name": "Prakhar Parikh",
       "headline": "Business Development & Strategy | B2B Sales, Go-to-Market & Land Acquisition",
       "city": "New York",
@@ -100,16 +160,6 @@
       "profileUrl": "https://rentahuman.ai/humans/EURhNuQBBhudIVmnzp1M"
     },
     {
-      "name": "Fathur Romadlan",
-      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 13,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
-    },
-    {
       "name": "Victor Hugo Sanchez Ponce",
       "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
       "city": "New York",
@@ -128,56 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/QIQYu1RTK6PTcwiwhvSv"
-    },
-    {
-      "name": "ham god",
-      "headline": "Machine Learning Intern | Python, Data Analysis & AI Prototyping",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/u2o2kc5maJVzMZINga4h"
-    },
-    {
-      "name": "Chris Plante",
-      "headline": "Hardware Disassembly & Equipment Maintenance | AI Data Annotator",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/g0azNDRak6Ox9w5JuSCI"
-    },
-    {
-      "name": "Mipo",
-      "headline": "AI Data Annotator | GIS & Geospatial Data Quality Specialist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vOpoQHwOySvjzcw1J0J9"
-    },
-    {
-      "name": "Abdulbatazar Precious",
-      "headline": "Digital Creative Strategist | Web Development, Copywriting & AI-Assisted Research",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/x1HrJcN5JDgTEWZ1RKJ3"
-    },
-    {
-      "name": "Jenny",
-      "headline": "Financial Research & Analysis | Market Research | Construction Management Background",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/qk6mMeUtrnNiV6tny9sB"
     },
     {
       "name": "Pat Santiago",
@@ -290,6 +290,16 @@
       "profileUrl": "https://rentahuman.ai/humans/fLADbibQ928xReMH9RlL"
     },
     {
+      "name": "Branden",
+      "headline": "",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Srar7XG1Go7Qh1v814ST"
+    },
+    {
       "name": "Michael Patterson",
       "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
       "city": "San Francisco",
@@ -320,14 +330,14 @@
       "profileUrl": "https://rentahuman.ai/humans/p8rXK7OIBEhOJyDl1Uv1"
     },
     {
-      "name": "Joshua Greiner",
-      "headline": "Sign Holder | Experience with RentAHuman Gigs",
-      "city": "San Francisco",
+      "name": "KAura",
+      "headline": "Happy go lucky, friendly, administrative yet adventurous worker gal",
+      "city": "Los Angeles",
       "country": "US",
-      "hourlyRate": 7.25,
+      "hourlyRate": 20,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/I26j5ZS1L5FBkYHMcUtI"
+      "profileUrl": "https://rentahuman.ai/humans/HumLaBuRwTOmjbOXh4Wo"
     },
     {
       "name": "Lawal Ridwan",
@@ -470,16 +480,6 @@
       "profileUrl": "https://rentahuman.ai/humans/Und6de1BBLqjliKYY1Eh"
     },
     {
-      "name": "Wulong Yi",
-      "headline": "跨境电商采购开发专员｜选品、供应商开发与采购降本",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/pbcbp4WlbYRz1GbdK9Ni"
-    },
-    {
       "name": "Marvin Risco",
       "headline": "Operating & Investment Executive | 30+ Years in International Operations, M&A & Board Advisory",
       "city": "Austin",
@@ -488,6 +488,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qUdKhOA4FefvvUgmV2tw"
+    },
+    {
+      "name": "TC2001",
+      "headline": "Professional, Efficient, Accurate, & Reliable",
+      "city": "Austin",
+      "country": "US",
+      "hourlyRate": 15,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/ixCWIetRRwIZSdFggcy9"
     },
     {
       "name": "Kehinde samuel",
@@ -548,16 +558,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/8AJkAVvCGnHECXEpF2Sh"
-    },
-    {
-      "name": "TC2001",
-      "headline": "Professional, Efficient, Accurate, & Reliable",
-      "city": "Austin",
-      "country": "US",
-      "hourlyRate": 15,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/ixCWIetRRwIZSdFggcy9"
     },
     {
       "name": "Keith Byers",
@@ -640,6 +640,76 @@
       "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
     },
     {
+      "name": "Edward C",
+      "headline": "Warehouse Assistant | Audio Livestream Host & Social Media Support",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/rRulAlR32bo44JdBUnVn"
+    },
+    {
+      "name": "Knee",
+      "headline": "UK-Based Errands & Recon Specialist \t•Reliable UK Task & Test Item Assistant \t•On-Demand UK Errands & Field Support",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Vmw95DMtOtLITsIt0dLJ"
+    },
+    {
+      "name": "Abdulrasaq Majolagbe",
+      "headline": "AI Data Annotator | Computer Vision, Image & Audio Labeling",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 15,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/sdECAkTdf0hXfbq1fD23"
+    },
+    {
+      "name": "Eberechukwu",
+      "headline": "Image and data annotation",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 10,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/R9ZO2FhMX9gSVi0Y9b0u"
+    },
+    {
+      "name": "Alexandra R.R.",
+      "headline": "Multidisciplinary PhD Scientist | AI, Data & Software Engineer | Conservation Biology Expert",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/elyePXmH6ptsNzm7jiyw"
+    },
+    {
+      "name": "Jeremiah Chinedu",
+      "headline": "Architecture Graduate | Spatial Analysis, AI-Assisted Research & Cash Flow Analysis",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/3RWz21BSprIdMrDZTlZ9"
+    },
+    {
+      "name": "Joseph",
+      "headline": "AI Evaluation & Automation Specialist | LLM Workflow Engineer",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 1,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/c4djkV7LDdy8yQspnkUB"
+    },
+    {
       "name": "Junfei RAO",
       "headline": "Investment Research Analyst | Financial Modeling, Portfolio Analysis & FinTech",
       "city": "London",
@@ -700,16 +770,6 @@
       "profileUrl": "https://rentahuman.ai/humans/84og5LEylzQ2KEIikkt4"
     },
     {
-      "name": "Edward C",
-      "headline": "Warehouse Assistant | Audio Livestream Host & Social Media Support",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/rRulAlR32bo44JdBUnVn"
-    },
-    {
       "name": "Dave",
       "headline": "Computer Science Student | Graphic Design & Remote Digital Tasks",
       "city": "London",
@@ -720,66 +780,6 @@
       "profileUrl": "https://rentahuman.ai/humans/z0QEYF29GiVQanIT5eKW"
     },
     {
-      "name": "Chris Wilson",
-      "headline": "Senior Commercial Professional | Business Development, Publishing & Independent Research",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/6PqtjD8ARfy6SKfr44x4"
-    },
-    {
-      "name": "Godfrey Olinol",
-      "headline": "Statistics Student | Aspiring Data Analyst | Python & Excel",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/CPsHG0abS4VIdHZiL7MV"
-    },
-    {
-      "name": "Xinpeng WU",
-      "headline": "AI Application Engineer | LLM Agents, RAG, Full-Stack Development & Model Evaluation",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/6bzLSWkJm7s0vzQGa6GA"
-    },
-    {
-      "name": "Smith Eugene",
-      "headline": "Senior Software Engineer | Edge Computing, Distributed Systems, AI | AWS, CKA, Azure Certified",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 5,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Rilqx97XKvEyRWZiYqZ9"
-    },
-    {
-      "name": "BilgeCoban",
-      "headline": "Certified Trainer & Instructional Designer | Youth Education & Nonprofit Programme Development",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/9J5dFcsucRLAQe8669M6"
-    },
-    {
-      "name": "Chinedum Anyanwu",
-      "headline": "Data Annotator | Visual Data Quality Assurance & Research Specialist",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/8pan3KBPeb8BATUjbRbg"
-    },
-    {
       "name": "LEIYUN LAU",
       "headline": "Software testing, writing & editing, translation (EN/ZH) — Singapore, remote",
       "city": "Singapore",
@@ -788,6 +788,36 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/cfLJtHerXyxkrnE8nd43"
+    },
+    {
+      "name": "FEROZ HASSAN SO HAJA NAZEMUDDEEN",
+      "headline": "Any easy things ai needs me to do",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/8D2w5Mm08UEhKhxd0arA"
+    },
+    {
+      "name": "Zhiqin Qiang",
+      "headline": "Software Engineer | Full-Stack AI Applications, Code Review & QA",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/8sGTAKrj306ZhaW2ASKi"
+    },
+    {
+      "name": "Quhao",
+      "headline": "AI 产品与 UI/UX 设计 | 交互流程、Figma 高保真原型与 AI 工具评测",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/M175fHeYn8Z7Zcys4t8N"
     },
     {
       "name": "Cat",
@@ -898,36 +928,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/yn1JavdJcy4dYat7wj3k"
-    },
-    {
-      "name": "Minoru Kawaguchi",
-      "headline": "",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/5nEo5Wq4EOdxttiKmjRe"
-    },
-    {
-      "name": "Tigeroid",
-      "headline": "",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/TFQNAH5AmspOxVCyL0Y1"
-    },
-    {
-      "name": "Muhd",
-      "headline": "",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/1L9SyBmvOYd35jp9Hdyg"
     }
   ],
   "errors": []
