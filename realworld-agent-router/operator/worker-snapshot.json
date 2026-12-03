@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-02T02:02:53+00:00",
+  "checkedAt": "2026-12-03T06:58:14+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -50,14 +50,54 @@
       "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
     },
     {
-      "name": "ARUBI UGBEM",
-      "headline": "Project Manager | Agile & Waterfall | Planning, Delivery & Cross-Functional Team Leadership",
+      "name": "Dejohnsons",
+      "headline": "Creative Director | Brand Design, Web Development & Video Editing | 7+ Years of Experience",
       "city": "New York",
       "country": "US",
       "hourlyRate": 7.25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/kxAb52Z4wCLDFjVDZ7p1"
+      "profileUrl": "https://rentahuman.ai/humans/3WpJ2mQe1NHaHJ0yY08t"
+    },
+    {
+      "name": "daniel ekum",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/3JkCsYLuI0nqL6ABfAvp"
+    },
+    {
+      "name": "Nelson Rocha",
+      "headline": "on the Field Analysis",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/9XjbqZajJhHDgLEW1q8y"
+    },
+    {
+      "name": "Claire Lainbllert",
+      "headline": "Customer Service Professional | Community Outreach & Guest Support",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/1LqzDUlDZgAYFFPYaY6b"
+    },
+    {
+      "name": "JC Rojas",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/spbMC1038VRYN2Saygl6"
     },
     {
       "name": "Jiahui Chen",
@@ -68,16 +108,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/hJInjaLAYx087AFWNgSt"
-    },
-    {
-      "name": "Monica Porras",
-      "headline": "Notary & Paralegal",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 75,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/yqh7YabVJuae0WjxKLrQ"
     },
     {
       "name": "omar boug",
@@ -148,36 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/jVwBtFXRJdq39EjBHAcP"
-    },
-    {
-      "name": "Tao David",
-      "headline": "Communications Engineering Student | Computer Vision Data Preparation for Robotics",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/EURhNuQBBhudIVmnzp1M"
-    },
-    {
-      "name": "Victor Hugo Sanchez Ponce",
-      "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
-    },
-    {
-      "name": "Noriel Gómez",
-      "headline": "Motivated College Student with Expertise in Lifeguarding, Customer Service & Administrative Support | Bilingual",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 30,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/QIQYu1RTK6PTcwiwhvSv"
     },
     {
       "name": "Pat Santiago",
@@ -330,6 +330,16 @@
       "profileUrl": "https://rentahuman.ai/humans/p8rXK7OIBEhOJyDl1Uv1"
     },
     {
+      "name": "ifeolu",
+      "headline": "Customer Success & Operations Professional | 8+ Years in Customer Lifecycle Management, AI Data & Travel Operations",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 10.34,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/uLcZnCviMUCJPliIiVhp"
+    },
+    {
       "name": "KAura",
       "headline": "Happy go lucky, friendly, administrative yet adventurous worker gal",
       "city": "Los Angeles",
@@ -368,16 +378,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/VYiTtdRVKszX7mFPu33B"
-    },
-    {
-      "name": "ifeolu",
-      "headline": "Customer Success & Operations Professional | 8+ Years in Customer Lifecycle Management, AI Data & Travel Operations",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 10.34,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/uLcZnCviMUCJPliIiVhp"
     },
     {
       "name": "Erika Pine",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
     },
     {
+      "name": "Olowofela Merrygold",
+      "headline": "Data Annotator | AI Content Evaluator | Quality Assurance Specialist | Freelance Writer",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/XPaBMAQ3FGmj1qgEIW4v"
+    },
+    {
       "name": "Edward C",
       "headline": "Warehouse Assistant | Audio Livestream Host & Social Media Support",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/84og5LEylzQ2KEIikkt4"
-    },
-    {
-      "name": "Dave",
-      "headline": "Computer Science Student | Graphic Design & Remote Digital Tasks",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/z0QEYF29GiVQanIT5eKW"
     },
     {
       "name": "LEIYUN LAU",
