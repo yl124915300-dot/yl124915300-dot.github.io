@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-04T07:46:39+00:00",
+  "checkedAt": "2026-12-04T20:40:56+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
+    },
+    {
+      "name": "Lanade Samuel",
+      "headline": "Production & Operations Manager | Project Coordination, Data Analysis & KPI Dashboards",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/LisBfV8TPJnw391F7yMY"
+    },
+    {
+      "name": "Stan N.",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 12,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
     },
     {
       "name": "Swietcher",
@@ -160,26 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/H3fBoXSIXPoFXsESbbdM"
     },
     {
-      "name": "Cookie Ho",
-      "headline": "Computing Graduate Student | Unity Games & TikTok and Douyin Effects",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Ta9pYyY4JryWaPhs79Z8"
-    },
-    {
-      "name": "Fathur Romadlan",
-      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 13,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
-    },
-    {
       "name": "Pat Santiago",
       "headline": "Founder of ACCELR8",
       "city": "San Francisco",
@@ -240,6 +240,16 @@
       "profileUrl": "https://rentahuman.ai/humans/Mzb2C5QzJY39zJ136dqP"
     },
     {
+      "name": "Matthew Farley",
+      "headline": "People skills. Solve problems 24/7.",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/25IrGHaBMCWqhL6eLljw"
+    },
+    {
       "name": "Edward James",
       "headline": "",
       "city": "San Francisco",
@@ -268,16 +278,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/e7YprcH7OaAqT9J2jw3z"
-    },
-    {
-      "name": "Matthew Farley",
-      "headline": "People skills. Solve problems 24/7.",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/25IrGHaBMCWqhL6eLljw"
     },
     {
       "name": "Martin Davis",
@@ -328,6 +328,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/p8rXK7OIBEhOJyDl1Uv1"
+    },
+    {
+      "name": "Moises",
+      "headline": "Customer Service & Hospitality Professional | POS, Food Service, Guest Relations",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/y1ZemC235nwkRqGifdeV"
+    },
+    {
+      "name": "Daniel Cherogony",
+      "headline": "Data Analytics & Digital Marketing Assistant | Python, Excel, Tableau",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 15,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/3TmG8k6LOwlZOoGVhjrb"
     },
     {
       "name": "Teddy",
@@ -458,26 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/54MsTgi7fzAFcDMD9CXf"
-    },
-    {
-      "name": "keith",
-      "headline": "AI Filmmaker & Short Drama Creator | Script to Final Edit",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/VMSQhAgDWeLl1outF56B"
-    },
-    {
-      "name": "钟天宇",
-      "headline": "Bilingual Project Manager | 5 Years in Stakeholder Coordination and Project Delivery",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/GsLjRVnfjJmjIpaz0Ong"
     },
     {
       "name": "Marvin Risco",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
     },
     {
+      "name": "Alexandra R.R.",
+      "headline": "Multidisciplinary PhD Scientist | AI, Data & Software Engineer | Conservation Biology Expert",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/elyePXmH6ptsNzm7jiyw"
+    },
+    {
       "name": "Navion",
       "headline": "Programme Manager & PMO Lead | NHS Transformation, Health Equity & Stakeholder Engagement",
       "city": "London",
@@ -718,16 +728,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/R9ZO2FhMX9gSVi0Y9b0u"
-    },
-    {
-      "name": "Alexandra R.R.",
-      "headline": "Multidisciplinary PhD Scientist | AI, Data & Software Engineer | Conservation Biology Expert",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 40,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/elyePXmH6ptsNzm7jiyw"
     },
     {
       "name": "Jeremiah Chinedu",
