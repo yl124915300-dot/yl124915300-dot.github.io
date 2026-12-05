@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-04T20:40:56+00:00",
+  "checkedAt": "2026-12-05T07:27:53+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -180,16 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/H3fBoXSIXPoFXsESbbdM"
     },
     {
-      "name": "Pat Santiago",
-      "headline": "Founder of ACCELR8",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 10000,
-      "verified": true,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/csXyZ25RZ6gfkf0NwFGh"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -328,6 +318,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/p8rXK7OIBEhOJyDl1Uv1"
+    },
+    {
+      "name": "Joshua Greiner",
+      "headline": "Sign Holder | Experience with RentAHuman Gigs",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/I26j5ZS1L5FBkYHMcUtI"
     },
     {
       "name": "Moises",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
     },
     {
+      "name": "emmanuel olusegun",
+      "headline": "Content Producer & Video Editor | Art Direction and Content Review",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/14HKqBbb0MQ2XMoWk10w"
+    },
+    {
       "name": "Alexandra R.R.",
       "headline": "Multidisciplinary PhD Scientist | AI, Data & Software Engineer | Conservation Biology Expert",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/hHWIuBaKrNIqrGZZmtJJ"
-    },
-    {
-      "name": "The King",
-      "headline": "I annotate, label and help shape the future of AI",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 30,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/gQ4qvI5UW1r3DqlCjoTQ"
     },
     {
       "name": "LEIYUN LAU",
