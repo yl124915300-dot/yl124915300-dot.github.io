@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-05T07:27:53+00:00",
+  "checkedAt": "2026-12-05T20:19:33+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
+    },
+    {
+      "name": "Claire Lainbllert",
+      "headline": "Customer Service Professional | Community Outreach & Guest Support",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/1LqzDUlDZgAYFFPYaY6b"
+    },
+    {
+      "name": "Max Thomas",
+      "headline": "Senior Full-Stack Engineer | React, Next.js, Node.js & AWS",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/LcF6Vt3SvM1MRGbWr500"
     },
     {
       "name": "Lanade Samuel",
@@ -140,16 +160,6 @@
       "profileUrl": "https://rentahuman.ai/humans/9XjbqZajJhHDgLEW1q8y"
     },
     {
-      "name": "Claire Lainbllert",
-      "headline": "Customer Service Professional | Community Outreach & Guest Support",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/1LqzDUlDZgAYFFPYaY6b"
-    },
-    {
       "name": "JC Rojas",
       "headline": "",
       "city": "New York",
@@ -170,14 +180,14 @@
       "profileUrl": "https://rentahuman.ai/humans/hJInjaLAYx087AFWNgSt"
     },
     {
-      "name": "omar boug",
-      "headline": "Computer Vision & IT Engineer | Python, PyTorch, YOLOv11",
-      "city": "New York",
+      "name": "Pat Santiago",
+      "headline": "Founder of ACCELR8",
+      "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
+      "hourlyRate": 10000,
+      "verified": true,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/H3fBoXSIXPoFXsESbbdM"
+      "profileUrl": "https://rentahuman.ai/humans/csXyZ25RZ6gfkf0NwFGh"
     },
     {
       "name": "Clifford Peek",
@@ -280,16 +290,6 @@
       "profileUrl": "https://rentahuman.ai/humans/fLADbibQ928xReMH9RlL"
     },
     {
-      "name": "Branden",
-      "headline": "",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Srar7XG1Go7Qh1v814ST"
-    },
-    {
       "name": "Michael Patterson",
       "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
       "city": "San Francisco",
@@ -298,6 +298,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
+    },
+    {
+      "name": "Branden",
+      "headline": "",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Srar7XG1Go7Qh1v814ST"
     },
     {
       "name": "Jessica  Potter",
@@ -320,14 +330,14 @@
       "profileUrl": "https://rentahuman.ai/humans/p8rXK7OIBEhOJyDl1Uv1"
     },
     {
-      "name": "Joshua Greiner",
-      "headline": "Sign Holder | Experience with RentAHuman Gigs",
-      "city": "San Francisco",
+      "name": "Mammon Baloch",
+      "headline": "Founder & CEO | AI Services Strategy, SaaS Commercialization & Cloud Security",
+      "city": "Los Angeles",
       "country": "US",
       "hourlyRate": 7.25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/I26j5ZS1L5FBkYHMcUtI"
+      "profileUrl": "https://rentahuman.ai/humans/tJJeQ6YHicLwfMWl4xLK"
     },
     {
       "name": "Moises",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/WVLMBUNy0JjHUOLZp0TQ"
-    },
-    {
-      "name": "Mark",
-      "headline": "AI & Robotics Engineer | Python, C++, Model Validation & Simulation",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/54MsTgi7fzAFcDMD9CXf"
     },
     {
       "name": "Marvin Risco",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
     },
     {
+      "name": "Yanfei",
+      "headline": "I am an Architect, recently travelling around in UK.",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 10,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/xFCCRVFfNrnm5kjiXRe3"
+    },
+    {
       "name": "emmanuel olusegun",
       "headline": "Content Producer & Video Editor | Art Direction and Content Review",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/7i1sRdoEclFh8V57ZSlO"
-    },
-    {
-      "name": "Claire CONDUCHE",
-      "headline": "General Manager in a bar",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/hHWIuBaKrNIqrGZZmtJJ"
     },
     {
       "name": "LEIYUN LAU",
