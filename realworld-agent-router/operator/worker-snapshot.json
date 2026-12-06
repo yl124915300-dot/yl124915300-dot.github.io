@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-05T20:19:33+00:00",
+  "checkedAt": "2026-12-06T07:14:47+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
+    },
+    {
+      "name": "Sahaj Gangwani",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 0.28,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/wFmbmoOBSObkZRfbdTNC"
+    },
+    {
+      "name": "fengwu chen",
+      "headline": "AI Project Developer | Python, Machine Learning & Data Analysis",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/3BFPnx4Ekp5AlZbEAZai"
     },
     {
       "name": "Claire Lainbllert",
@@ -158,36 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/9XjbqZajJhHDgLEW1q8y"
-    },
-    {
-      "name": "JC Rojas",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/spbMC1038VRYN2Saygl6"
-    },
-    {
-      "name": "Jiahui Chen",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/hJInjaLAYx087AFWNgSt"
-    },
-    {
-      "name": "Pat Santiago",
-      "headline": "Founder of ACCELR8",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 10000,
-      "verified": true,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/csXyZ25RZ6gfkf0NwFGh"
     },
     {
       "name": "Clifford Peek",
@@ -330,6 +320,26 @@
       "profileUrl": "https://rentahuman.ai/humans/p8rXK7OIBEhOJyDl1Uv1"
     },
     {
+      "name": "Joshua Greiner",
+      "headline": "Sign Holder | Experience with RentAHuman Gigs",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/I26j5ZS1L5FBkYHMcUtI"
+    },
+    {
+      "name": "Hrach  G",
+      "headline": "Independent Delivery Driver | Los Angeles Route Navigation | AI Data Collection Candidate",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/wUqWZOojYFHBUxCf2GVm"
+    },
+    {
       "name": "Mammon Baloch",
       "headline": "Founder & CEO | AI Services Strategy, SaaS Commercialization & Cloud Security",
       "city": "Los Angeles",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/kUMGOnmWSYWDZb0nJLrJ"
-    },
-    {
-      "name": "Samuel Spira",
-      "headline": "Music Business & Sales Professional | Artist Booking, Outreach & Deal Negotiation",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/WVLMBUNy0JjHUOLZp0TQ"
     },
     {
       "name": "Marvin Risco",
