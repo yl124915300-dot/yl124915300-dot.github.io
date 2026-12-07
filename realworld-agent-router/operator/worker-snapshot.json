@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-06T20:20:59+00:00",
+  "checkedAt": "2026-12-07T07:49:39+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,36 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
+    },
+    {
+      "name": "Fathur Romadlan",
+      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 13,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
+    },
+    {
+      "name": "Dwayne Johnson",
+      "headline": "AI Trainer & LLM Evaluator | Multimodal Annotation, QA & AI Product Testing",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 8,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/ubzX4sUn7p0yfyVtW5Ky"
+    },
+    {
+      "name": "Victor Hugo Sanchez Ponce",
+      "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
     },
     {
       "name": "Stan N.",
@@ -148,36 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/t8JWJIKDfaJq879CbhqA"
-    },
-    {
-      "name": "Dejohnsons",
-      "headline": "Creative Director | Brand Design, Web Development & Video Editing | 7+ Years of Experience",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/3WpJ2mQe1NHaHJ0yY08t"
-    },
-    {
-      "name": "daniel ekum",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/3JkCsYLuI0nqL6ABfAvp"
-    },
-    {
-      "name": "Nelson Rocha",
-      "headline": "on the Field Analysis",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 40,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/9XjbqZajJhHDgLEW1q8y"
     },
     {
       "name": "Clifford Peek",
@@ -640,6 +640,26 @@
       "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
     },
     {
+      "name": "Alexandra R.R.",
+      "headline": "AI Evaluation Specialist & Conservation Biology PhD | LLM Benchmarking and Scientific QA",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/elyePXmH6ptsNzm7jiyw"
+    },
+    {
+      "name": "Kelvin Kipngetich",
+      "headline": "AI Trainer & Data Evaluator | LLM Evaluation, Image Edit QA & Software Engineering",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Y0XGeyPnmRFSHGwAF90C"
+    },
+    {
       "name": "Yanfei",
       "headline": "I am an Architect, recently travelling around in UK.",
       "city": "London",
@@ -658,16 +678,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/14HKqBbb0MQ2XMoWk10w"
-    },
-    {
-      "name": "Alexandra R.R.",
-      "headline": "Multidisciplinary PhD Scientist | AI, Data & Software Engineer | Conservation Biology Expert",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 40,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/elyePXmH6ptsNzm7jiyw"
     },
     {
       "name": "Navion",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/c4djkV7LDdy8yQspnkUB"
-    },
-    {
-      "name": "Junfei RAO",
-      "headline": "Investment Research Analyst | Financial Modeling, Portfolio Analysis & FinTech",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/7i1sRdoEclFh8V57ZSlO"
     },
     {
       "name": "LEIYUN LAU",
