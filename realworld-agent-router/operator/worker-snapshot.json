@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-08T18:05:51+00:00",
+  "checkedAt": "2026-12-09T03:39:47+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
+    },
+    {
+      "name": "Shawn Grauel",
+      "headline": "UX designer | content marketing and product photography",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 30,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/lYyQ3rP7uLfMqYI7g4E1"
+    },
+    {
+      "name": "Paolo Reyes",
+      "headline": "Senior Software Engineer | Full-Stack Development, Debugging & LLM Integrations",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0UKIY7uiEQdKPPpaukGg"
     },
     {
       "name": "bj watkins",
@@ -160,26 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/3BFPnx4Ekp5AlZbEAZai"
     },
     {
-      "name": "Claire Lainbllert",
-      "headline": "Customer Service Professional | Community Outreach & Guest Support",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/1LqzDUlDZgAYFFPYaY6b"
-    },
-    {
-      "name": "Max Thomas",
-      "headline": "Senior Full-Stack Engineer | React, Next.js, Node.js & AWS",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/LcF6Vt3SvM1MRGbWr500"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -270,16 +270,6 @@
       "profileUrl": "https://rentahuman.ai/humans/fLADbibQ928xReMH9RlL"
     },
     {
-      "name": "Michael Patterson",
-      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
-    },
-    {
       "name": "Vance",
       "headline": "Smart, Outgoing, Former Advertising AE",
       "city": "San Francisco",
@@ -288,6 +278,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/6GpKwRCWCiUPErcXG9ld"
+    },
+    {
+      "name": "Michael Patterson",
+      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
     },
     {
       "name": "Branden",
