@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-10T14:16:25+00:00",
+  "checkedAt": "2026-12-11T09:06:58+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
+    },
+    {
+      "name": "Micah",
+      "headline": "Investment Analyst | Private Equity, Financial Modeling & Fund Operations",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/TA70g65ajSHBC69UboVk"
+    },
+    {
+      "name": "Victor Hugo Sanchez Ponce",
+      "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
     },
     {
       "name": "Stan N.",
@@ -160,26 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/CthIPE2s31FIlaTKpEWz"
     },
     {
-      "name": "Joseph Olowu",
-      "headline": "Programmer Analyst | SQL & ETL Pipelines | AI Evaluation & Annotation QA",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/3M3hZRjkARqT1Dcgpewr"
-    },
-    {
-      "name": "Shreyas",
-      "headline": "Aspiring Data Scientist & AI/ML Engineer | LLM, RAG, and Python",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 0.28,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/iMukWfJnVOHZnXUGu0Kv"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -210,16 +210,6 @@
       "profileUrl": "https://rentahuman.ai/humans/LeslpRApFx3JrRemEXSE"
     },
     {
-      "name": "Edward James",
-      "headline": "",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Jc0Zdf3mCCpi8y7fcWnf"
-    },
-    {
       "name": "Matthew Farley",
       "headline": "People skills. Solve problems 24/7.",
       "city": "San Francisco",
@@ -228,6 +218,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/25IrGHaBMCWqhL6eLljw"
+    },
+    {
+      "name": "Edward James",
+      "headline": "",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Jc0Zdf3mCCpi8y7fcWnf"
     },
     {
       "name": "Iris Pierre",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
     },
     {
+      "name": "Dave",
+      "headline": "Computer Science Student | Graphic Design & Remote Digital Tasks",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/z0QEYF29GiVQanIT5eKW"
+    },
+    {
       "name": "Yanfei",
       "headline": "I am an Architect, recently travelling around in UK.",
       "city": "London",
@@ -770,14 +780,14 @@
       "profileUrl": "https://rentahuman.ai/humans/sdECAkTdf0hXfbq1fD23"
     },
     {
-      "name": "Eberechukwu",
-      "headline": "Image and data annotation",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 10,
+      "name": "Stephen See",
+      "headline": "APAC Technical Sales Leader | Energy SaaS, Solar Analytics, Battery Storage & Grid Software",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/R9ZO2FhMX9gSVi0Y9b0u"
+      "profileUrl": "https://rentahuman.ai/humans/qLSfWhIsqsQzXuB7WWzF"
     },
     {
       "name": "LEIYUN LAU",
@@ -918,16 +928,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/OrcDA75ACjkpQMizaboh"
-    },
-    {
-      "name": "Hesham Rashed",
-      "headline": "",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/RwRbIdAdQv1vaG5NSlcp"
     }
   ],
   "errors": []
