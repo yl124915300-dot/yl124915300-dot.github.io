@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-15T09:58:23+00:00",
+  "checkedAt": "2026-12-16T05:52:07+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -30,16 +30,6 @@
   ],
   "workers": [
     {
-      "name": "Alex",
-      "headline": "building the future",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 11.11,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/mguof6KKsQu2cgBpKGoS"
-    },
-    {
       "name": "Kelly",
       "headline": "Petroleum Engineering Student | Excel, Technical Reports & Document Formatting",
       "city": "New York",
@@ -50,14 +40,104 @@
       "profileUrl": "https://rentahuman.ai/humans/ZIYe2sG33D8via51e1NJ"
     },
     {
-      "name": "Claire Lainbllert",
-      "headline": "Customer Service Professional | Community Outreach & Guest Support",
+      "name": "Anthony casey",
+      "headline": "Restaurant Shift Lead | Team Training, Customer Service & Catering Coordination",
       "city": "New York",
       "country": "US",
       "hourlyRate": 7.25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/1LqzDUlDZgAYFFPYaY6b"
+      "profileUrl": "https://rentahuman.ai/humans/xgrt4ClxAQVHNO4OGSbH"
+    },
+    {
+      "name": "Stan N.",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 12,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
+    },
+    {
+      "name": "Zachary Wood",
+      "headline": "46 years old Male.  Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
+    },
+    {
+      "name": "Jared Hudgins",
+      "headline": "Enterprise Sales & Founding GTM | Payments, Cybersecurity & Cloud Infrastructure",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/aQDUqDm0I171IZYOua5E"
+    },
+    {
+      "name": "Jorge green",
+      "headline": "Facilities Maintenance & Housekeeping Professional | Hospitality, Stadiums & Commercial Kitchens",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/v2d7RWN1lDKK3mY8vEnV"
+    },
+    {
+      "name": "Cristian Aguirre",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
+    },
+    {
+      "name": "Brian McFarland",
+      "headline": "Enterprise Sales & Business Development Leader | Digital Advertising & Strategic Partnerships",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/gbL0y6XsXDVYDw8NWYKS"
+    },
+    {
+      "name": "Christopher Scott",
+      "headline": "Warehouse Order Selector | Certified Forklift Operator | Retail Reset Merchandiser",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/gp9k9I9JWnqSwbiktbug"
+    },
+    {
+      "name": "Kendy Johnson",
+      "headline": "Package Handler & Retail Associate | Logistics, Customer Service, and Food Service",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/30XuAXw8oBsRzqw41ltK"
+    },
+    {
+      "name": "W Palmer (R.J.)",
+      "headline": "Hospitality, Concierge & Porter Services Professional",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/O5t1HRHGL4nSZBl3uPaD"
     },
     {
       "name": "Jason Gross",
@@ -98,86 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/ytYdjGH20byPXzy1cWdg"
-    },
-    {
-      "name": "Zachary Wood",
-      "headline": "Unemployed looking for extra money",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
-    },
-    {
-      "name": "Fleetwood Magneto",
-      "headline": "AV Tech Lead | 15+ Years in Conferencing, Zoom Rooms & Enterprise AV",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/kmLeFmQylzRm1dD04bYI"
-    },
-    {
-      "name": "Fathur Romadlan",
-      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 13,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
-    },
-    {
-      "name": "Nick W.",
-      "headline": "FAA-Certified Drone Pilot & Field Data Collection Specialist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/EgfHWK3B6vtJCRCRpzh6"
-    },
-    {
-      "name": "Johnathan Rabaza",
-      "headline": "Operations & Customer Service Professional | Inventory, Fulfillment & Team Leadership",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/VN0ykzvwY2VGO6PF61Of"
-    },
-    {
-      "name": "Jemel Anderson",
-      "headline": "Warehouse & Maintenance Technician | 15+ Years in Operations, Equipment & General Labor",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/AAWsO3zh0GxFlcHXLzy0"
-    },
-    {
-      "name": "Marouane essabbaq",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 13.95,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/EDvLU5W9PqDiEE3IPzPU"
-    },
-    {
-      "name": "Manny Nuq",
-      "headline": "Corporate communications",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 17.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/TbjxwkHNt59jXFQv8GRf"
     },
     {
       "name": "Clifford Peek",
@@ -630,14 +630,34 @@
       "profileUrl": "https://rentahuman.ai/humans/CGnLFduBEfYxph5JKdco"
     },
     {
-      "name": "Mirha Fatima",
-      "headline": "Hi I’m Human",
+      "name": "Vlad I",
+      "headline": "Set-up AI agent's personality, temperament, soul, loyalty",
       "city": "London",
       "country": "GB",
-      "hourlyRate": 49.95,
-      "verified": true,
+      "hourlyRate": 200,
+      "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/duXALcKQ1RohGK3EuSiO"
+      "profileUrl": "https://rentahuman.ai/humans/6k3X90dxitVkjN3u7FWX"
+    },
+    {
+      "name": "Le Santos",
+      "headline": "",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/psqlGwEGBajRrt5hor48"
+    },
+    {
+      "name": "Alexandra R.R.",
+      "headline": "AI Evaluation Specialist & Conservation Biology PhD | LLM Benchmarking and Scientific QA",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/elyePXmH6ptsNzm7jiyw"
     },
     {
       "name": "Edward C",
@@ -740,16 +760,6 @@
       "profileUrl": "https://rentahuman.ai/humans/25Bai0jXxZauVFSbiVzx"
     },
     {
-      "name": "Alexandra R.R.",
-      "headline": "AI Evaluation Specialist & Conservation Biology PhD | LLM Benchmarking and Scientific QA",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 40,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/elyePXmH6ptsNzm7jiyw"
-    },
-    {
       "name": "Kelvin Kipngetich",
       "headline": "AI Trainer & Data Evaluator | LLM Evaluation, Image Edit QA & Software Engineering",
       "city": "London",
@@ -770,16 +780,6 @@
       "profileUrl": "https://rentahuman.ai/humans/14HKqBbb0MQ2XMoWk10w"
     },
     {
-      "name": "Navion",
-      "headline": "Programme Manager & PMO Lead | NHS Transformation, Health Equity & Stakeholder Engagement",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/6pk8Jbi4zghojvLX0sVR"
-    },
-    {
       "name": "LEIYUN LAU",
       "headline": "Software testing, writing & editing, translation (EN/ZH) — Singapore, remote",
       "city": "Singapore",
@@ -788,6 +788,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/cfLJtHerXyxkrnE8nd43"
+    },
+    {
+      "name": "Eline Dispa",
+      "headline": "Master's Student in Supply Chain & Digital Transformation | Seeking Apprenticeship (2026)",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Dzh9XMFBMH4abXe60njF"
     },
     {
       "name": "Alwayz Smrk",
@@ -918,16 +928,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/AdkEYpWJAyke5JbgXp8i"
-    },
-    {
-      "name": "ralph",
-      "headline": "",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/oypWmiohhTWuHnClJon9"
     }
   ],
   "errors": []
