@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-17T05:38:29+00:00",
+  "checkedAt": "2026-12-17T12:50:26+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -40,6 +40,46 @@
       "profileUrl": "https://rentahuman.ai/humans/ZIYe2sG33D8via51e1NJ"
     },
     {
+      "name": "W Palmer (R.J.)",
+      "headline": "Hospitality, Concierge & Porter Services Professional",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/O5t1HRHGL4nSZBl3uPaD"
+    },
+    {
+      "name": "Jorge green",
+      "headline": "Facilities Maintenance & Housekeeping Professional | Hospitality, Stadiums & Commercial Kitchens",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/v2d7RWN1lDKK3mY8vEnV"
+    },
+    {
+      "name": "Zachary Wood",
+      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 45,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
+    },
+    {
+      "name": "Thunder Alkali",
+      "headline": "Quick-Service Restaurant Manager | Staff Training, Scheduling & Guest Service",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/95XpQgBebljkAs5DHUOS"
+    },
+    {
       "name": "timothy smith",
       "headline": "Construction Laborer | Delivery & Warehouse Operations",
       "city": "New York",
@@ -58,16 +98,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/V8lbU67V94YpNVrn5ub3"
-    },
-    {
-      "name": "W Palmer (R.J.)",
-      "headline": "Hospitality, Concierge & Porter Services Professional",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/O5t1HRHGL4nSZBl3uPaD"
     },
     {
       "name": "Cristian Aguirre",
@@ -148,36 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/kmLeFmQylzRm1dD04bYI"
-    },
-    {
-      "name": "Alfred Nelson",
-      "headline": "Maintenance Porter | Floor Care, Pressure Washing & Handyman Repairs",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/zV9EYb7m4R5TZQjID5p3"
-    },
-    {
-      "name": "Anthony casey",
-      "headline": "Restaurant Shift Lead | Team Training, Customer Service & Catering Coordination",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/xgrt4ClxAQVHNO4OGSbH"
-    },
-    {
-      "name": "Zachary Wood",
-      "headline": "46 years old Male.  Strong, reliable and personable.",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
     },
     {
       "name": "Clifford Peek",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
     },
     {
-      "name": "Yoanna Flores",
-      "headline": "Customer Service & Event Support | Food Distribution, Delivery & Administrative Assistance",
+      "name": "Sean Swanson",
+      "headline": "Health Monitor | Harm Reduction, Overdose Response & Emergency Care",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 7.25,
+      "hourlyRate": 20,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/p8rXK7OIBEhOJyDl1Uv1"
+      "profileUrl": "https://rentahuman.ai/humans/TdvmZ5dWnMtI9YZl961N"
     },
     {
       "name": "Coyote",
@@ -780,6 +780,16 @@
       "profileUrl": "https://rentahuman.ai/humans/oPONm94h5mciJY2o17qO"
     },
     {
+      "name": "Ricky",
+      "headline": "Marketing Manager | Go-to-Market Strategy, Content & Social Growth",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/liknmqmus9R1FmRCJy1O"
+    },
+    {
       "name": "LEIYUN LAU",
       "headline": "Software testing, writing & editing, translation (EN/ZH) — Singapore, remote",
       "city": "Singapore",
@@ -918,16 +928,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/B5GWDD4S9zhqwqSiWx1J"
-    },
-    {
-      "name": "jixuan yuan",
-      "headline": "AI Product Builder | Agent Workflows & Business Automation",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/AdkEYpWJAyke5JbgXp8i"
     }
   ],
   "errors": []
