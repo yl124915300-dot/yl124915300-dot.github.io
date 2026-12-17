@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-17T12:50:26+00:00",
+  "checkedAt": "2026-12-17T21:57:47+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,66 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/ZIYe2sG33D8via51e1NJ"
+    },
+    {
+      "name": "Cristian Aguirre",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
+    },
+    {
+      "name": "Stan N.",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 12,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
+    },
+    {
+      "name": "Jemel Anderson",
+      "headline": "Warehouse & Maintenance Technician | 15+ Years in Operations, Equipment & General Labor",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/AAWsO3zh0GxFlcHXLzy0"
+    },
+    {
+      "name": "Joe Christman",
+      "headline": "Fine Dining Server, Bartender & Host | Restaurant Management Experience",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/4bQ2Ie9tdVtdwsDtpqP8"
+    },
+    {
+      "name": "Reverthon Santos",
+      "headline": "Process & Verification Specialist | Power Platform, Automation & Audit",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 25.5,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/pWQ9yVLrrTJVYo9T5vcQ"
+    },
+    {
+      "name": "timothy smith",
+      "headline": "Construction Laborer | Delivery & Warehouse Operations",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/MdHND2lTiI2rYB5CgVfP"
     },
     {
       "name": "W Palmer (R.J.)",
@@ -80,16 +140,6 @@
       "profileUrl": "https://rentahuman.ai/humans/95XpQgBebljkAs5DHUOS"
     },
     {
-      "name": "timothy smith",
-      "headline": "Construction Laborer | Delivery & Warehouse Operations",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/MdHND2lTiI2rYB5CgVfP"
-    },
-    {
       "name": "Meg Stern",
       "headline": "LLM Evaluator & AI Red Teamer | Multilingual AI Quality and Safety Specialist",
       "city": "New York",
@@ -98,16 +148,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/V8lbU67V94YpNVrn5ub3"
-    },
-    {
-      "name": "Cristian Aguirre",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
     },
     {
       "name": "Alpha Conteh",
@@ -138,46 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/gbL0y6XsXDVYDw8NWYKS"
-    },
-    {
-      "name": "Stan N.",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 12,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
-    },
-    {
-      "name": "Jonny M",
-      "headline": "Comedy Talent Manager, Live Event Producer & Digital Media Strategist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/UEFOX61s0ClOF0kdW2Qr"
-    },
-    {
-      "name": "Noah Morato",
-      "headline": "Kitchen Assistant, Counter Service Crew Member & Mover",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Om2iN9EnbsKGEFKIjK6T"
-    },
-    {
-      "name": "Fleetwood Magneto",
-      "headline": "AV Tech Lead | 15+ Years in Conferencing, Zoom Rooms & Enterprise AV",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/kmLeFmQylzRm1dD04bYI"
     },
     {
       "name": "Clifford Peek",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
     },
     {
-      "name": "Sean Swanson",
-      "headline": "Health Monitor | Harm Reduction, Overdose Response & Emergency Care",
+      "name": "Andy A.",
+      "headline": "Staff-Level Software Engineer & Founder | iOS, Full-Stack & AI Tools",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 20,
+      "hourlyRate": 7.25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/TdvmZ5dWnMtI9YZl961N"
+      "profileUrl": "https://rentahuman.ai/humans/owBIvZOxCNZGdUubPFCH"
     },
     {
       "name": "Coyote",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "Stephen Calhoun",
+      "headline": "Influencer Management & Brand Deals",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 100,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/eq7BH55u4dERqedrG2OW"
     },
     {
       "name": "rickheard369@icloud.com",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/3TmG8k6LOwlZOoGVhjrb"
-    },
-    {
-      "name": "Teddy",
-      "headline": "anything",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/gJFbUWWk63fVGzzzBcCc"
     },
     {
       "name": "Marvin Risco",
@@ -780,16 +780,6 @@
       "profileUrl": "https://rentahuman.ai/humans/oPONm94h5mciJY2o17qO"
     },
     {
-      "name": "Ricky",
-      "headline": "Marketing Manager | Go-to-Market Strategy, Content & Social Growth",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/liknmqmus9R1FmRCJy1O"
-    },
-    {
       "name": "LEIYUN LAU",
       "headline": "Software testing, writing & editing, translation (EN/ZH) — Singapore, remote",
       "city": "Singapore",
@@ -798,6 +788,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/cfLJtHerXyxkrnE8nd43"
+    },
+    {
+      "name": "Ricky",
+      "headline": "Marketing Manager | Go-to-Market Strategy, Content & Social Growth",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/liknmqmus9R1FmRCJy1O"
     },
     {
       "name": "Eline Dispa",
