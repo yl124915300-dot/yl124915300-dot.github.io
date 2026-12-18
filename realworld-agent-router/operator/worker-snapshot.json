@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-18T12:29:37+00:00",
+  "checkedAt": "2026-12-18T21:51:11+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -40,24 +40,24 @@
       "profileUrl": "https://rentahuman.ai/humans/ZIYe2sG33D8via51e1NJ"
     },
     {
-      "name": "W Palmer (R.J.)",
-      "headline": "Hospitality, Concierge & Porter Services Professional",
+      "name": "Reverthon Santos",
+      "headline": "Process & Verification Specialist | Power Platform, Automation & Audit",
       "city": "New York",
       "country": "US",
-      "hourlyRate": 7.25,
+      "hourlyRate": 25.5,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/O5t1HRHGL4nSZBl3uPaD"
+      "profileUrl": "https://rentahuman.ai/humans/pWQ9yVLrrTJVYo9T5vcQ"
     },
     {
-      "name": "Tahira Muhammad",
-      "headline": "Instructional Designer | English Lecturer | Curriculum Strategist | 15+ Yrs in EdTech & AI Integration",
+      "name": "Zachary Wood",
+      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
       "city": "New York",
       "country": "US",
-      "hourlyRate": 50,
+      "hourlyRate": 45,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/i1PD4cKnBd53UQ9bAcUI"
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
     },
     {
       "name": "Cristian Aguirre",
@@ -68,6 +68,46 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
+    },
+    {
+      "name": "W Palmer (R.J.)",
+      "headline": "Hospitality, Concierge & Porter Services Professional",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 17,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/O5t1HRHGL4nSZBl3uPaD"
+    },
+    {
+      "name": "Patrick Golden",
+      "headline": "AI Agent Builder & Workflow Automation Consultant",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
+    },
+    {
+      "name": "Nelson Rocha",
+      "headline": "on the Field Analysis",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/9XjbqZajJhHDgLEW1q8y"
+    },
+    {
+      "name": "Tahira Muhammad",
+      "headline": "Instructional Designer | English Lecturer | Curriculum Strategist | 15+ Yrs in EdTech & AI Integration",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/i1PD4cKnBd53UQ9bAcUI"
     },
     {
       "name": "Stan N.",
@@ -100,16 +140,6 @@
       "profileUrl": "https://rentahuman.ai/humans/4bQ2Ie9tdVtdwsDtpqP8"
     },
     {
-      "name": "Reverthon Santos",
-      "headline": "Process & Verification Specialist | Power Platform, Automation & Audit",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 25.5,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/pWQ9yVLrrTJVYo9T5vcQ"
-    },
-    {
       "name": "timothy smith",
       "headline": "Construction Laborer | Delivery & Warehouse Operations",
       "city": "New York",
@@ -130,16 +160,6 @@
       "profileUrl": "https://rentahuman.ai/humans/v2d7RWN1lDKK3mY8vEnV"
     },
     {
-      "name": "Zachary Wood",
-      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 45,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
-    },
-    {
       "name": "Thunder Alkali",
       "headline": "Quick-Service Restaurant Manager | Staff Training, Scheduling & Guest Service",
       "city": "New York",
@@ -158,26 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/V8lbU67V94YpNVrn5ub3"
-    },
-    {
-      "name": "Alpha Conteh",
-      "headline": "Nonprofit Founder | Program Evaluation, Research & Startup Development",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/9KHMprgGqtPiJ0BCPMFj"
-    },
-    {
-      "name": "Jason",
-      "headline": "Bilingual Hospitality Professional | Fine Dining, Catering & Front Desk Service",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/ytYdjGH20byPXzy1cWdg"
     },
     {
       "name": "Clifford Peek",
@@ -270,6 +270,16 @@
       "profileUrl": "https://rentahuman.ai/humans/fLADbibQ928xReMH9RlL"
     },
     {
+      "name": "Branden",
+      "headline": "",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Srar7XG1Go7Qh1v814ST"
+    },
+    {
       "name": "Brianna S",
       "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
       "city": "San Francisco",
@@ -310,16 +320,6 @@
       "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
     },
     {
-      "name": "Branden",
-      "headline": "",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Srar7XG1Go7Qh1v814ST"
-    },
-    {
       "name": "Jessica  Potter",
       "headline": "SIGN HOLDER AND BRAND AMBASSADOR, Administrative & Personal Assistant | Scheduling, Bookkeeping & Business Support",
       "city": "San Francisco",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "Teddy",
+      "headline": "anything",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/gJFbUWWk63fVGzzzBcCc"
     },
     {
       "name": "Brandon Duhon",
@@ -458,16 +468,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/wUqWZOojYFHBUxCf2GVm"
-    },
-    {
-      "name": "Mammon Baloch",
-      "headline": "Founder & CEO | AI Services Strategy, SaaS Commercialization & Cloud Security",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/tJJeQ6YHicLwfMWl4xLK"
     },
     {
       "name": "Moises",
