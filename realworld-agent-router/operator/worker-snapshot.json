@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-17T21:57:47+00:00",
+  "checkedAt": "2026-12-18T05:03:15+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/ZIYe2sG33D8via51e1NJ"
+    },
+    {
+      "name": "Tahira Muhammad",
+      "headline": "Instructional Designer | English Lecturer | Curriculum Strategist | 15+ Yrs in EdTech & AI Integration",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/i1PD4cKnBd53UQ9bAcUI"
     },
     {
       "name": "Cristian Aguirre",
@@ -170,16 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/ytYdjGH20byPXzy1cWdg"
     },
     {
-      "name": "Brian McFarland",
-      "headline": "Enterprise Sales & Business Development Leader | Digital Advertising & Strategic Partnerships",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/gbL0y6XsXDVYDw8NWYKS"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -208,6 +208,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/LeslpRApFx3JrRemEXSE"
+    },
+    {
+      "name": "Sean Swanson",
+      "headline": "Health Monitor | Harm Reduction, Overdose Response & Emergency Care",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/TdvmZ5dWnMtI9YZl961N"
     },
     {
       "name": "Matthew Farley",
@@ -260,6 +270,16 @@
       "profileUrl": "https://rentahuman.ai/humans/fLADbibQ928xReMH9RlL"
     },
     {
+      "name": "Brianna S",
+      "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
+    },
+    {
       "name": "Branfon Karani M",
       "headline": "Nurse",
       "city": "San Francisco",
@@ -278,16 +298,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/6GpKwRCWCiUPErcXG9ld"
-    },
-    {
-      "name": "Brianna S",
-      "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 40,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
     },
     {
       "name": "Michael Patterson",
@@ -318,16 +328,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
-    },
-    {
-      "name": "Andy A.",
-      "headline": "Staff-Level Software Engineer & Founder | iOS, Full-Stack & AI Tools",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/owBIvZOxCNZGdUubPFCH"
     },
     {
       "name": "Coyote",
