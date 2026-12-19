@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-19T16:54:54+00:00",
+  "checkedAt": "2026-12-19T21:09:36+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -29,6 +29,26 @@
     }
   ],
   "workers": [
+    {
+      "name": "Calvin Tan",
+      "headline": "Environmental Science Student | GIS Mapping, Raster Analysis & Excel",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/3L94FTeTzXN3gz1ys8Z8"
+    },
+    {
+      "name": "Zachary Wood",
+      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 45,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
+    },
     {
       "name": "Belal Aamer",
       "headline": "Legal Researcher & Trademark Examiner | IP Law, Governance & Compliance",
@@ -90,16 +110,6 @@
       "profileUrl": "https://rentahuman.ai/humans/pWQ9yVLrrTJVYo9T5vcQ"
     },
     {
-      "name": "Zachary Wood",
-      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 45,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
-    },
-    {
       "name": "Cristian Aguirre",
       "headline": "",
       "city": "New York",
@@ -108,16 +118,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
-    },
-    {
-      "name": "W Palmer (R.J.)",
-      "headline": "Hospitality, Concierge & Porter Services Professional",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 17,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/O5t1HRHGL4nSZBl3uPaD"
     },
     {
       "name": "Patrick Golden",
