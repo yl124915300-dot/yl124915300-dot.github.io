@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-19T11:52:05+00:00",
+  "checkedAt": "2026-12-19T16:54:54+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -490,6 +490,16 @@
       "profileUrl": "https://rentahuman.ai/humans/qUdKhOA4FefvvUgmV2tw"
     },
     {
+      "name": "Dan Ross",
+      "headline": "Full-Stack Software Developer | PHP, Laravel, JavaScript & Vue.js",
+      "city": "Austin",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/MKBt9ZBMQr8Y6CLG18CR"
+    },
+    {
       "name": "Zach",
       "headline": "Server & Bartender | 10+ Years in Hospitality | Restaurant Management Experience",
       "city": "Austin",
@@ -620,14 +630,14 @@
       "profileUrl": "https://rentahuman.ai/humans/d8wl3gNciuD4Iu40dmfl"
     },
     {
-      "name": "Ian Klopper",
-      "headline": "",
-      "city": "Austin",
-      "country": "US",
-      "hourlyRate": 7.25,
+      "name": "Chantelle",
+      "headline": "Performing Arts Graduate | Acting, Theatre & Content Creation",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/PA4CEowqkDaD1yzKuWLt"
+      "profileUrl": "https://rentahuman.ai/humans/CAxq9PWnnXcwcx5jOKIO"
     },
     {
       "name": "Nitya Dasa",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/psqlGwEGBajRrt5hor48"
-    },
-    {
-      "name": "Edward C",
-      "headline": "Warehouse Assistant | Audio Livestream Host & Social Media Support",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/rRulAlR32bo44JdBUnVn"
     },
     {
       "name": "LEIYUN LAU",
