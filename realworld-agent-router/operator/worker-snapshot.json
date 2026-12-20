@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-20T17:11:03+00:00",
+  "checkedAt": "2026-12-20T21:27:33+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -30,6 +30,16 @@
   ],
   "workers": [
     {
+      "name": "Kamene",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/RZOhjzI3Wdtwx4JXfvdx"
+    },
+    {
       "name": "Victor Hugo Sanchez Ponce",
       "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
       "city": "New York",
@@ -48,16 +58,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
-    },
-    {
-      "name": "Kamene",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/RZOhjzI3Wdtwx4JXfvdx"
     },
     {
       "name": "Calvin Tan",
