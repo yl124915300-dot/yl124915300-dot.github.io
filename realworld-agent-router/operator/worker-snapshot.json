@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-19T21:09:36+00:00",
+  "checkedAt": "2026-12-20T04:44:58+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -29,6 +29,16 @@
     }
   ],
   "workers": [
+    {
+      "name": "Kamene",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/RZOhjzI3Wdtwx4JXfvdx"
+    },
     {
       "name": "Calvin Tan",
       "headline": "Environmental Science Student | GIS Mapping, Raster Analysis & Excel",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/AAWsO3zh0GxFlcHXLzy0"
-    },
-    {
-      "name": "Joe Christman",
-      "headline": "Fine Dining Server, Bartender & Host | Restaurant Management Experience",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/4bQ2Ie9tdVtdwsDtpqP8"
     },
     {
       "name": "Clifford Peek",
@@ -630,6 +630,16 @@
       "profileUrl": "https://rentahuman.ai/humans/d8wl3gNciuD4Iu40dmfl"
     },
     {
+      "name": "Donja",
+      "headline": "UGC Creator, Model & Brand Ambassador",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/bnAcis8b5m1It4tiF73Q"
+    },
+    {
       "name": "Chantelle",
       "headline": "Performing Arts Graduate | Acting, Theatre & Content Creation",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/6k3X90dxitVkjN3u7FWX"
-    },
-    {
-      "name": "Le Santos",
-      "headline": "",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/psqlGwEGBajRrt5hor48"
     },
     {
       "name": "LEIYUN LAU",
