@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-20T11:57:28+00:00",
+  "checkedAt": "2026-12-20T17:11:03+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -30,6 +30,26 @@
   ],
   "workers": [
     {
+      "name": "Victor Hugo Sanchez Ponce",
+      "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
+    },
+    {
+      "name": "Zachary Wood",
+      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 45,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
+    },
+    {
       "name": "Kamene",
       "headline": "",
       "city": "New York",
@@ -48,16 +68,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/3L94FTeTzXN3gz1ys8Z8"
-    },
-    {
-      "name": "Zachary Wood",
-      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 45,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
     },
     {
       "name": "Belal Aamer",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
-    },
-    {
-      "name": "Jemel Anderson",
-      "headline": "Warehouse & Maintenance Technician | 15+ Years in Operations, Equipment & General Labor",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/AAWsO3zh0GxFlcHXLzy0"
     },
     {
       "name": "Clifford Peek",
