@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-20T21:27:33+00:00",
+  "checkedAt": "2026-12-21T05:17:15+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -30,6 +30,26 @@
   ],
   "workers": [
     {
+      "name": "Zachary Wood",
+      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 45,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
+    },
+    {
+      "name": "Patrick Golden",
+      "headline": "AI Agent Builder & Workflow Automation Consultant",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
+    },
+    {
       "name": "Kamene",
       "headline": "",
       "city": "New York",
@@ -48,16 +68,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
-    },
-    {
-      "name": "Zachary Wood",
-      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 45,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
     },
     {
       "name": "Calvin Tan",
@@ -138,16 +148,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
-    },
-    {
-      "name": "Patrick Golden",
-      "headline": "AI Agent Builder & Workflow Automation Consultant",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
     },
     {
       "name": "Nelson Rocha",
@@ -340,6 +340,16 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "Yuzhou Zheng",
+      "headline": "Investments",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 75,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/nNY7A4T4ihmv72IJtwpB"
+    },
+    {
       "name": "Antonio Pontarelli",
       "headline": "Senior Product Manager & Builder | AI Workflows, Internal Tools, and Financial Platforms",
       "city": "Los Angeles",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/plO1y8QYHEdjjGFmBEco"
-    },
-    {
-      "name": "Syed Lanka",
-      "headline": "Python AI Engineer | 6+ Years in Backend Engineering | RAG, LLM Apps & APIs",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/qdktQ7O6lw9Bnd3WMttL"
     },
     {
       "name": "Marvin Risco",
