@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-22T13:51:14+00:00",
+  "checkedAt": "2026-12-22T22:56:03+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
+    },
+    {
+      "name": "Jonny M",
+      "headline": "Comedy Talent Manager, Live Event Producer & Digital Media Strategist",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/UEFOX61s0ClOF0kdW2Qr"
+    },
+    {
+      "name": "Aran",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 15,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Jj14DyFYEjOVdC3UKOH8"
     },
     {
       "name": "Georgios Kalogeropoulos",
@@ -160,26 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/NtCNlMhSyxVABZHuHv7r"
     },
     {
-      "name": "Justin Astafanous",
-      "headline": "Restaurant Server & Brunch Bartender | High-Volume Dining, Private Events & Catering",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/PWsrhhra8m3W7ZECiYKP"
-    },
-    {
-      "name": "bryan martinez",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/aGtlnuDwiVJJYNitSjqX"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -218,6 +218,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/TdvmZ5dWnMtI9YZl961N"
+    },
+    {
+      "name": "Tommy Ryan",
+      "headline": "Bartender & Bar Manager | Hospitality, Inventory, Training & POS Operations",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/ezOT2UciLoZPreFtVAVL"
     },
     {
       "name": "Matthew Farley",
@@ -270,6 +280,16 @@
       "profileUrl": "https://rentahuman.ai/humans/fLADbibQ928xReMH9RlL"
     },
     {
+      "name": "Michael Patterson",
+      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
+    },
+    {
       "name": "Brianna S",
       "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
       "city": "San Francisco",
@@ -310,26 +330,6 @@
       "profileUrl": "https://rentahuman.ai/humans/6GpKwRCWCiUPErcXG9ld"
     },
     {
-      "name": "Michael Patterson",
-      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
-    },
-    {
-      "name": "Jessica  Potter",
-      "headline": "SIGN HOLDER AND BRAND AMBASSADOR, Administrative & Personal Assistant | Scheduling, Bookkeeping & Business Support",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
-    },
-    {
       "name": "Coyote",
       "headline": "Creative AI-native artist & producer",
       "city": "Los Angeles",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "IRON HORSE (Horse)",
+      "headline": "Do Moore for Less",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/hlw5tFuDwxYdyVQcOv1W"
     },
     {
       "name": "Amanda Nevarez",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/O6gdFOTgnianMgk42uB6"
-    },
-    {
-      "name": "Godwin",
-      "headline": "Quality Assurance | Detail-Oriented Review for Audiobook QA",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/zMSHaTeHaOmEKfQm6aNZ"
     },
     {
       "name": "Marvin Risco",
