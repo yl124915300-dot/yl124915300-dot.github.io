@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-21T14:54:55+00:00",
+  "checkedAt": "2026-12-22T00:23:32+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -40,6 +40,16 @@
       "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
     },
     {
+      "name": "Aquila A.",
+      "headline": "Student Services and Operations Assistant | Financial Aid Support, Campus Housing, and Team Leadership",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/9ySSPOjGYNrZealEfItj"
+    },
+    {
       "name": "Fleetwood Magneto",
       "headline": "AV Tech Lead | 15+ Years in Conferencing, Zoom Rooms & Enterprise AV",
       "city": "New York",
@@ -48,16 +58,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/kmLeFmQylzRm1dD04bYI"
-    },
-    {
-      "name": "Stan N.",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 12,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
     },
     {
       "name": "Matt Sussman",
@@ -340,6 +340,26 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "Riley Porcarello",
+      "headline": "Creator Partnerships & Talent Strategy Leader | Brand Deals, Monetization & Campaigns",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/I35hEVyReDY2iYkMn1vV"
+    },
+    {
+      "name": "Matthew Larsen",
+      "headline": "anything you need done",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/VYiTtdRVKszX7mFPu33B"
+    },
+    {
       "name": "Andrew reda",
       "headline": "Bilingual AI Data Annotator & Language Specialist | Arabic-English Translation and LLM Evaluation",
       "city": "Los Angeles",
@@ -458,26 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/65wSvbxT4Dw24HOjy7Q5"
-    },
-    {
-      "name": "M  Fox",
-      "headline": "Careful, Independent Thinker | Research, Evaluation & Quality Checking",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/oI5xQ282YOVw53qtCRYi"
-    },
-    {
-      "name": "Bradley Keller",
-      "headline": "Complete tasks",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/UJSKYeRCJS4wkxneyUsw"
     },
     {
       "name": "Marvin Risco",
@@ -630,14 +630,24 @@
       "profileUrl": "https://rentahuman.ai/humans/d8wl3gNciuD4Iu40dmfl"
     },
     {
-      "name": "Joshua Chinweuba Torti",
-      "headline": "AI Data Annotator & Response Evaluator | Prompt Writing and Quality Assurance",
+      "name": "Ximan Mao",
+      "headline": "Student",
       "city": "London",
       "country": "GB",
       "hourlyRate": 16.26,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/TkmHoKMQxyIL9DeKG9pZ"
+      "profileUrl": "https://rentahuman.ai/humans/rnzbQtT2LaAQfwxGoKW8"
+    },
+    {
+      "name": "Abdus-salam Musa",
+      "headline": "Legal Researcher & AI Response Evaluator | Student Advocacy and Legal Writing",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0UncExWJDCSrolb7r5cN"
     },
     {
       "name": "Donja",
@@ -648,6 +658,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/bnAcis8b5m1It4tiF73Q"
+    },
+    {
+      "name": "Joshua Chinweuba Torti",
+      "headline": "AI Data Annotator & Response Evaluator | Prompt Writing and Quality Assurance",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/TkmHoKMQxyIL9DeKG9pZ"
     },
     {
       "name": "Chantelle",
@@ -758,26 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/fo8sgjfS8ysWx6jjp18l"
-    },
-    {
-      "name": "Dave",
-      "headline": "Computer Science Student | Graphic Design & Remote Digital Tasks",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/z0QEYF29GiVQanIT5eKW"
-    },
-    {
-      "name": "Chris Wilson",
-      "headline": "Senior Commercial Professional | Business Development, Publishing & Independent Research",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/6PqtjD8ARfy6SKfr44x4"
     },
     {
       "name": "LEIYUN LAU",
