@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-23T05:49:17+00:00",
+  "checkedAt": "2026-12-23T13:34:15+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
+    },
+    {
+      "name": "Tiffany Johnson",
+      "headline": "Customer Service Professional | Retail Sales, Food Service & Shift Supervision",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vt8pLDcUvozH43m2Nptf"
     },
     {
       "name": "Wushi",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/MuJraXdRp1gmg3yYRM5V"
-    },
-    {
-      "name": "trisandwock",
-      "headline": "Freelance Web Designer & Digital Marketer | SEO, Email & Social Media",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/cFW3WO2MXZt73fBfwLWN"
     },
     {
       "name": "Clifford Peek",
@@ -630,6 +630,36 @@
       "profileUrl": "https://rentahuman.ai/humans/gD6G1YCJMpSA1X1i8uct"
     },
     {
+      "name": "Chantelle",
+      "headline": "Performing Arts Graduate | Acting, Theatre & Content Creation",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/CAxq9PWnnXcwcx5jOKIO"
+    },
+    {
+      "name": "Mamah emeka stephen",
+      "headline": "Software Developer | AI Response Reviewer & Rubric Evaluator",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/XuP0ttmcZwr4ekwiWHYV"
+    },
+    {
+      "name": "Luke Rawlins",
+      "headline": "Supply Chain & Operations Lead | Inventory Planning, Warehouse Optimisation & Continuous Improvement",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/fo8sgjfS8ysWx6jjp18l"
+    },
+    {
       "name": "Alexandra R.R.",
       "headline": "AI Evaluation Specialist & Conservation Biology PhD | LLM Benchmarking and Scientific QA",
       "city": "London",
@@ -690,16 +720,6 @@
       "profileUrl": "https://rentahuman.ai/humans/TkmHoKMQxyIL9DeKG9pZ"
     },
     {
-      "name": "Chantelle",
-      "headline": "Performing Arts Graduate | Acting, Theatre & Content Creation",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/CAxq9PWnnXcwcx5jOKIO"
-    },
-    {
       "name": "Nitya Dasa",
       "headline": "Facilities & Operations Coordinator | Contractor Management & Workflow Automation",
       "city": "London",
@@ -758,26 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/OFR37g5oCcFoq9UEOvmP"
-    },
-    {
-      "name": "Mark Dekker",
-      "headline": "Auditor",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 16.26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/CJmrYYLOs1faGOv8lG4k"
-    },
-    {
-      "name": "Kelani AbdulRahmon Ayobami",
-      "headline": "I annotate, label and help shape the future of AI",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 30,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/gQ4qvI5UW1r3DqlCjoTQ"
     },
     {
       "name": "FC",
