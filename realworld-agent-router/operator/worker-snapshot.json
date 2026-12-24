@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-24T13:40:15+00:00",
+  "checkedAt": "2026-12-24T22:44:40+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -40,11 +40,21 @@
       "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
     },
     {
-      "name": "Zachary Wood",
-      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
+      "name": "Ayoola Peter",
+      "headline": "Video Editor & Content Creator | Customer Service and Administrative Support",
       "city": "New York",
       "country": "US",
-      "hourlyRate": 45,
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Zachary Wood",
+      "headline": "Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 25,
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/687I47CMfEihnoHub9kZ"
-    },
-    {
-      "name": "Jonny M",
-      "headline": "Comedy Talent Manager, Live Event Producer & Digital Media Strategist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/UEFOX61s0ClOF0kdW2Qr"
     },
     {
       "name": "Clifford Peek",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
     },
     {
-      "name": "kelvie carpenter",
-      "headline": "Event & Operations Manager | Retail, Restaurant & Banquet Leadership",
+      "name": "Jerod Snider",
+      "headline": "Team player",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 22,
+      "hourlyRate": 25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/IcmpDP0Ty23hc4jtKp2h"
+      "profileUrl": "https://rentahuman.ai/humans/Qcmng3b0Jk9oECnrDpva"
     },
     {
       "name": "Coyote",
