@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-24T05:52:38+00:00",
+  "checkedAt": "2026-12-24T13:40:15+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -40,6 +40,16 @@
       "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
     },
     {
+      "name": "Zachary Wood",
+      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 45,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
+    },
+    {
       "name": "Cristian Aguirre",
       "headline": "",
       "city": "New York",
@@ -68,16 +78,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/MEJiGSIiqLPclDdaWKKw"
-    },
-    {
-      "name": "Zachary Wood",
-      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 45,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
     },
     {
       "name": "James Taylor",
@@ -340,6 +340,16 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "Developer",
+      "headline": "",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
+    },
+    {
       "name": "David Anderson",
       "headline": "Detail-oriented field verification & photography specialist",
       "city": "Los Angeles",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/Ya0xk1bf7eU1Gm1R5K0y"
-    },
-    {
-      "name": "David Wilson",
-      "headline": "On-demand IRL tasks, pickups and site inspections",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 31,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/QaRgf1sAumK7rS7NMFy0"
     },
     {
       "name": "Marvin Risco",
@@ -630,6 +630,16 @@
       "profileUrl": "https://rentahuman.ai/humans/8AJkAVvCGnHECXEpF2Sh"
     },
     {
+      "name": "Engr Qudrat Ullah",
+      "headline": "Software Engineer & QA Automation Engineer | Python, Java, .NET & Selenium | 3+ Years",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 30,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
+    },
+    {
       "name": "James Johnson",
       "headline": "Hardware setup, line waiting and local errands specialist",
       "city": "London",
@@ -770,14 +780,14 @@
       "profileUrl": "https://rentahuman.ai/humans/kgAgArNWfeJIXrHtfHkW"
     },
     {
-      "name": "Sophia Miller",
-      "headline": "Personal courier, errands & physical task solver",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 26,
+      "name": "LEIYUN LAU",
+      "headline": "Software testing, writing & editing, translation (EN/ZH) — Singapore, remote",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/A4t84LpTumuiwxEWWlm6"
+      "profileUrl": "https://rentahuman.ai/humans/cfLJtHerXyxkrnE8nd43"
     },
     {
       "name": "Aurora",
@@ -798,16 +808,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/7lJs2cLpNsPB2pqMB43y"
-    },
-    {
-      "name": "LEIYUN LAU",
-      "headline": "Software testing, writing & editing, translation (EN/ZH) — Singapore, remote",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/cfLJtHerXyxkrnE8nd43"
     },
     {
       "name": "Ricky",
