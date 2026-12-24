@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-23T22:48:29+00:00",
+  "checkedAt": "2026-12-24T05:52:38+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -38,6 +38,46 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/EYmrFlT2x8KtkfJuJlVH"
+    },
+    {
+      "name": "Cristian Aguirre",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
+    },
+    {
+      "name": "Fathur Romadlan",
+      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 13,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
+    },
+    {
+      "name": "Fonso",
+      "headline": "Access to physical cash",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/MEJiGSIiqLPclDdaWKKw"
+    },
+    {
+      "name": "Zachary Wood",
+      "headline": "Woody46 years old Male.  Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 45,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
     },
     {
       "name": "James Taylor",
@@ -100,16 +140,6 @@
       "profileUrl": "https://rentahuman.ai/humans/c8MULNfFAH8oQR2ZTjcT"
     },
     {
-      "name": "Cristian Aguirre",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
-    },
-    {
       "name": "Hannah",
       "headline": "Remote Digital Professional | HTML, Web Support & Digital Operations",
       "city": "New York",
@@ -148,36 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/UEFOX61s0ClOF0kdW2Qr"
-    },
-    {
-      "name": "Aran",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 15,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Jj14DyFYEjOVdC3UKOH8"
-    },
-    {
-      "name": "Georgios Kalogeropoulos",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/7RsTeYhcXlefZxmQhSYh"
-    },
-    {
-      "name": "Blake Panguin",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/7yxjy3j0Bo6Fei49GOko"
     },
     {
       "name": "Clifford Peek",
@@ -260,16 +260,6 @@
       "profileUrl": "https://rentahuman.ai/humans/e7YprcH7OaAqT9J2jw3z"
     },
     {
-      "name": "Michael Patterson",
-      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
-    },
-    {
       "name": "Brianna S",
       "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
       "city": "San Francisco",
@@ -278,6 +268,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
+    },
+    {
+      "name": "Michael Patterson",
+      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
     },
     {
       "name": "Branden",
