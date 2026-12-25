@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-25T13:31:33+00:00",
+  "checkedAt": "2026-12-25T22:44:22+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Steve McDowall",
+      "headline": "Broadcast & Media Engineer, AI-Augmented Automation, Avid & Telestream Expert | 25+ Years Experience",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/NhtcxcrbQHXOVwrPqt9p"
     },
     {
       "name": "Stephen Cacour",
@@ -170,16 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/FVQtLZI5hsTzzug6n0I7"
     },
     {
-      "name": "Tiffany Johnson",
-      "headline": "Customer Service Professional | Retail Sales, Food Service & Shift Supervision",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vt8pLDcUvozH43m2Nptf"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -260,6 +260,16 @@
       "profileUrl": "https://rentahuman.ai/humans/e7YprcH7OaAqT9J2jw3z"
     },
     {
+      "name": "Vance",
+      "headline": "Smart, Outgoing, Former Advertising AE",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 35,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/6GpKwRCWCiUPErcXG9ld"
+    },
+    {
       "name": "Brianna S",
       "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
       "city": "San Francisco",
@@ -300,16 +310,6 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
-      "name": "Vance",
-      "headline": "Smart, Outgoing, Former Advertising AE",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 35,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/6GpKwRCWCiUPErcXG9ld"
-    },
-    {
       "name": "Jessica  Potter",
       "headline": "SIGN HOLDER AND BRAND AMBASSADOR, Administrative & Personal Assistant | Scheduling, Bookkeeping & Business Support",
       "city": "San Francisco",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
     },
     {
-      "name": "Steven",
-      "headline": "I make it happen, there’s some puddle on the floor I put my coat over it like a gentlemen u need the hard carry on Val I got u",
+      "name": "Sun Jam",
+      "headline": "Warehouse and Service Professional | Package Handling, Delivery & Customer Service",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 50,
+      "hourlyRate": 7.25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/6CXgdVT7tjmdRZtnE9tz"
+      "profileUrl": "https://rentahuman.ai/humans/tevB9acyZCN6kYOa7QDT"
     },
     {
       "name": "Coyote",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
     },
     {
+      "name": "Omer Sen",
+      "headline": "Principal Cloud & AI Infrastructure Engineer | AWS, Azure, Kubernetes & NVIDIA GPUs",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/20bR5N9HeORoRUWZCSVY"
+    },
+    {
       "name": "Le Santos",
       "headline": "",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/UgMJCURIaksCEg0ylyJO"
-    },
-    {
-      "name": "Michael Miller",
-      "headline": "Personal courier, errands & physical task solver",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 21,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/EHQSXKIWH9vVc5OIKpx1"
     },
     {
       "name": "LEIYUN LAU",
