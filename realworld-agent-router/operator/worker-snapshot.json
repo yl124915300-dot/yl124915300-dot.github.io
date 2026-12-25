@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-24T22:44:40+00:00",
+  "checkedAt": "2026-12-25T05:43:54+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
     },
     {
-      "name": "Jerod Snider",
-      "headline": "Team player",
+      "name": "Steven",
+      "headline": "I make it happen, there’s some puddle on the floor I put my coat over it like a gentlemen u need the hard carry on Val I got u",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 25,
+      "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Qcmng3b0Jk9oECnrDpva"
+      "profileUrl": "https://rentahuman.ai/humans/6CXgdVT7tjmdRZtnE9tz"
     },
     {
       "name": "Coyote",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
     },
     {
+      "name": "Kaninet Abebayehu",
+      "headline": "Freelance QA Tester | Website Testing, Bug Reporting & Online Research",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 10,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/uWuTzfC8UtolpBc0CMuy"
+    },
+    {
       "name": "James Johnson",
       "headline": "Hardware setup, line waiting and local errands specialist",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/hFaYogB4WiVSuRlTsejh"
-    },
-    {
-      "name": "Daniel Wilson",
-      "headline": "Detail-oriented field verification & photography specialist",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 38,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/kgAgArNWfeJIXrHtfHkW"
     },
     {
       "name": "LEIYUN LAU",
