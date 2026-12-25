@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-25T05:43:54+00:00",
+  "checkedAt": "2026-12-25T13:31:33+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Stephen Cacour",
+      "headline": "Music Producer & Recording Engineer | Logic Pro, Vocal & Live Band Recording",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/P35oHhFZt9HStv62SRO0"
     },
     {
       "name": "Zachary Wood",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/vt8pLDcUvozH43m2Nptf"
-    },
-    {
-      "name": "Wushi",
-      "headline": "AI Data Annotation & Data Entry Specialist | 4+ Years of High-Accuracy Dataset Labeling",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/687I47CMfEihnoHub9kZ"
     },
     {
       "name": "Clifford Peek",
@@ -340,6 +340,16 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "Ivan Diaz-Pineda",
+      "headline": "",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/lmweDHkHVHJCQR9fdlL7"
+    },
+    {
       "name": "Developer",
       "headline": "",
       "city": "Los Angeles",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/7bgzN5Lv68LGvov1KlG6"
-    },
-    {
-      "name": "Olivia Harris",
-      "headline": "Detail-oriented field verification & photography specialist",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 33,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Ya0xk1bf7eU1Gm1R5K0y"
     },
     {
       "name": "Marvin Risco",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
     },
     {
+      "name": "Le Santos",
+      "headline": "",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/psqlGwEGBajRrt5hor48"
+    },
+    {
       "name": "Kaninet Abebayehu",
       "headline": "Freelance QA Tester | Website Testing, Bug Reporting & Online Research",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/EHQSXKIWH9vVc5OIKpx1"
-    },
-    {
-      "name": "Lucas Johnson",
-      "headline": "Detail-oriented field verification & photography specialist",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 17,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/hFaYogB4WiVSuRlTsejh"
     },
     {
       "name": "LEIYUN LAU",
