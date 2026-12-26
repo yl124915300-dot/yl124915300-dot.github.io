@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-25T22:44:22+00:00",
+  "checkedAt": "2026-12-26T05:39:37+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Gachy ultimo",
+      "headline": "Finance & Economics Student | Financial Analysis, Modeling & Data Research",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/jZEcxqOFlMhblgJMydE2"
+    },
+    {
+      "name": "Stan N.",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 12,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
     },
     {
       "name": "Steve McDowall",
@@ -160,26 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/NE8dhWeo6d8tf1TyCQBL"
     },
     {
-      "name": "Lucas Thomas",
-      "headline": "Detail-oriented field verification & photography specialist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 37,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/c8MULNfFAH8oQR2ZTjcT"
-    },
-    {
-      "name": "Hannah",
-      "headline": "Remote Digital Professional | HTML, Web Support & Digital Operations",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/FVQtLZI5hsTzzug6n0I7"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -188,6 +188,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/ee7UFrKHeCfOQq7yI8tO"
+    },
+    {
+      "name": "Cierra",
+      "headline": "I can do whatever you can do but better🫡😁",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 30,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vr4iMrm2zKYdPa5GaBjs"
     },
     {
       "name": "KC",
@@ -318,16 +328,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
-    },
-    {
-      "name": "Sun Jam",
-      "headline": "Warehouse and Service Professional | Package Handling, Delivery & Customer Service",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/tevB9acyZCN6kYOa7QDT"
     },
     {
       "name": "Coyote",
@@ -490,6 +490,26 @@
       "profileUrl": "https://rentahuman.ai/humans/qUdKhOA4FefvvUgmV2tw"
     },
     {
+      "name": "Jasielb4",
+      "headline": "Operations & Logistics Manager | Material Handling, Dispatch & Delivery",
+      "city": "Austin",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/qoRRxiU8OZ2r672QHEHt"
+    },
+    {
+      "name": "todb",
+      "headline": "Security Research Leader | Vulnerability Disclosure, CVE & Critical Infrastructure",
+      "city": "Austin",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/IwGsXWZFJQpDdsmnGZmX"
+    },
+    {
       "name": "Shannon Borntrager",
       "headline": "Senior Instructional Designer | Learning Strategy, SaaS Enablement & AI Learning",
       "city": "Austin",
@@ -608,26 +628,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/sFUun1c8bMz7PLxNsleD"
-    },
-    {
-      "name": "Brandon Little",
-      "headline": "",
-      "city": "Austin",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/0lZTUvefL00cUCUCLi3X"
-    },
-    {
-      "name": "Matthew Brice",
-      "headline": "Music Producer & Marketer",
-      "city": "Austin",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/8AJkAVvCGnHECXEpF2Sh"
     },
     {
       "name": "Engr Qudrat Ullah",
