@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-26T05:39:37+00:00",
+  "checkedAt": "2026-12-26T12:49:57+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -270,6 +270,16 @@
       "profileUrl": "https://rentahuman.ai/humans/e7YprcH7OaAqT9J2jw3z"
     },
     {
+      "name": "Michael Patterson",
+      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
+    },
+    {
       "name": "Vance",
       "headline": "Smart, Outgoing, Former Advertising AE",
       "city": "San Francisco",
@@ -288,16 +298,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
-    },
-    {
-      "name": "Michael Patterson",
-      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
     },
     {
       "name": "Branden",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
     },
     {
+      "name": "Ismael Babineaux",
+      "headline": "IT Support Professional | Linux, AWS & Network Troubleshooting",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/USBrIqbdLlGcdcm1vURh"
+    },
+    {
       "name": "Omer Sen",
       "headline": "Principal Cloud & AI Infrastructure Engineer | AWS, Azure, Kubernetes & NVIDIA GPUs",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/46Q4OXhtV0Xl34boYJFN"
-    },
-    {
-      "name": "Michael Smith",
-      "headline": "On-demand IRL tasks, pickups and site inspections",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/UgMJCURIaksCEg0ylyJO"
     },
     {
       "name": "LEIYUN LAU",
