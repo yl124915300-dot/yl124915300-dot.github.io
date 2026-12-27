@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-26T21:39:53+00:00",
+  "checkedAt": "2026-12-27T05:29:19+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -58,6 +58,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/u2o2kc5maJVzMZINga4h"
+    },
+    {
+      "name": "tenzin norphel",
+      "headline": "Historical Researcher & Writer | Archival Research, Education Support & Outreach",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/wD6rjtxbdmTDaLjGDoKE"
     },
     {
       "name": "Zachary Wood",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/JcDATABsqP4ST9kAont0"
-    },
-    {
-      "name": "Alex Taylor",
-      "headline": "On-demand IRL tasks, pickups and site inspections",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 19,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vLiEvuTbRaSf5SqnH51a"
     },
     {
       "name": "Clifford Peek",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
-      "name": "Jessica  Potter",
-      "headline": "SIGN HOLDER AND BRAND AMBASSADOR, Administrative & Personal Assistant | Scheduling, Bookkeeping & Business Support",
+      "name": "Ariel",
+      "headline": "",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 20,
+      "hourlyRate": 7.25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/TMIm62Zb4OpP8Jffib6f"
+      "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
     },
     {
       "name": "Coyote",
@@ -340,16 +340,6 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
-      "name": "Ivan Diaz-Pineda",
-      "headline": "",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/lmweDHkHVHJCQR9fdlL7"
-    },
-    {
       "name": "Developer",
       "headline": "",
       "city": "Los Angeles",
@@ -358,6 +348,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
+    },
+    {
+      "name": "Ivan Diaz-Pineda",
+      "headline": "",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/lmweDHkHVHJCQR9fdlL7"
     },
     {
       "name": "David Anderson",
