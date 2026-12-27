@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-27T13:00:02+00:00",
+  "checkedAt": "2026-12-27T22:05:00+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "abed",
+      "headline": "AI & Full-Stack Developer | LLM Agents, RAG & Model Evaluation",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/UPTpckcU6sMmSTNcWTgv"
+    },
+    {
+      "name": "Adham Hassouna",
+      "headline": "Marketing Project Manager | Account Management & Campaign Coordination",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/gTfGLbDsmDyq5DQwC9Jg"
     },
     {
       "name": "ham god",
@@ -158,26 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/PxdngquBMTn2L79El2DE"
-    },
-    {
-      "name": "Michael Miller",
-      "headline": "Detail-oriented field verification & photography specialist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 38,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vAanZk6nPJwZscLzWgDA"
-    },
-    {
-      "name": "David Brown",
-      "headline": "Hardware setup, line waiting and local errands specialist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 23,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/JcDATABsqP4ST9kAont0"
     },
     {
       "name": "Clifford Peek",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
-      "name": "Charlene Smith",
-      "headline": "Executive Support & Business Development | Recruiting, Outreach & Healthcare Coordination",
+      "name": "Andrea",
+      "headline": "Operational Support Specialist | AI Testing, Event Logistics & Customer Service",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 7.25,
+      "hourlyRate": 20,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/8FVlJSnejV5tmiQFpuWB"
+      "profileUrl": "https://rentahuman.ai/humans/h4ERVI2ebMkDMnjCokYp"
     },
     {
       "name": "Coyote",
@@ -640,16 +640,6 @@
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
     },
     {
-      "name": "BLA",
-      "headline": "Senior product engineer in London: software testing, research, writing and AI automation",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/wkh3ULFB3sTIoVyrhoQr"
-    },
-    {
       "name": "Kestrel Quinn",
       "headline": "Product engineer: software testing, technical writing and research",
       "city": "London",
@@ -778,6 +768,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/gkoHNqOo9OwQwJz7IRAM"
+    },
+    {
+      "name": "Daniel Smith",
+      "headline": "Reliable local assistant & on-site researcher",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 30,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/GFrWUv6wusHJ2hjLqqFU"
     },
     {
       "name": "LEIYUN LAU",
