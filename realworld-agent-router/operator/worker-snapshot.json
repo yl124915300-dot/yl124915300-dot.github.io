@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-27T05:29:19+00:00",
+  "checkedAt": "2026-12-27T13:00:02+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
-      "name": "Ariel",
-      "headline": "",
+      "name": "Charlene Smith",
+      "headline": "Executive Support & Business Development | Recruiting, Outreach & Healthcare Coordination",
       "city": "San Francisco",
       "country": "US",
       "hourlyRate": 7.25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
+      "profileUrl": "https://rentahuman.ai/humans/8FVlJSnejV5tmiQFpuWB"
     },
     {
       "name": "Coyote",
@@ -340,6 +340,16 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "Matthew Larsen",
+      "headline": "anything you need done",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/VYiTtdRVKszX7mFPu33B"
+    },
+    {
       "name": "Developer",
       "headline": "",
       "city": "Los Angeles",
@@ -348,6 +358,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
+    },
+    {
+      "name": "D Nash Stabolito",
+      "headline": "Tenant Advocate & Community Organizer | Housing Stability, Disability Access & Resident Councils",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/NcqUl8NqiRJeo517uDIr"
     },
     {
       "name": "Ivan Diaz-Pineda",
@@ -458,26 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/GI7zX3wSfgcguSai6lwl"
-    },
-    {
-      "name": "Daniel Johnson",
-      "headline": "Hardware setup, line waiting and local errands specialist",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 15,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/rkeEBhVsWQRtaER9QTPr"
-    },
-    {
-      "name": "Ethan Smith",
-      "headline": "Reliable local assistant & on-site researcher",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 21,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/7bgzN5Lv68LGvov1KlG6"
     },
     {
       "name": "Marvin Risco",
@@ -640,6 +640,36 @@
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
     },
     {
+      "name": "BLA",
+      "headline": "Senior product engineer in London: software testing, research, writing and AI automation",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/wkh3ULFB3sTIoVyrhoQr"
+    },
+    {
+      "name": "Kestrel Quinn",
+      "headline": "Product engineer: software testing, technical writing and research",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/LOI5dUE30VIiHPoOxTcG"
+    },
+    {
+      "name": "Borislav",
+      "headline": "",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/lLGbFDZlXBsu5wGcHKEQ"
+    },
+    {
       "name": "Ismael Babineaux",
       "headline": "IT Support Professional | Linux, AWS & Network Troubleshooting",
       "city": "London",
@@ -748,36 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/gkoHNqOo9OwQwJz7IRAM"
-    },
-    {
-      "name": "Daniel Smith",
-      "headline": "Reliable local assistant & on-site researcher",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 30,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/GFrWUv6wusHJ2hjLqqFU"
-    },
-    {
-      "name": "Emma Thomas",
-      "headline": "Hardware setup, line waiting and local errands specialist",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 21,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/zh6M2Q9sX2kgUTuC5eCQ"
-    },
-    {
-      "name": "Daniel Harris",
-      "headline": "Detail-oriented field verification & photography specialist",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/46Q4OXhtV0Xl34boYJFN"
     },
     {
       "name": "LEIYUN LAU",
