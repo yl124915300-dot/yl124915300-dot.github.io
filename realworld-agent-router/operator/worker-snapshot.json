@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-28T05:59:00+00:00",
+  "checkedAt": "2026-12-28T16:18:02+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -270,16 +270,6 @@
       "profileUrl": "https://rentahuman.ai/humans/e7YprcH7OaAqT9J2jw3z"
     },
     {
-      "name": "Brianna S",
-      "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 40,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
-    },
-    {
       "name": "Michael Patterson",
       "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
       "city": "San Francisco",
@@ -288,6 +278,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
+    },
+    {
+      "name": "Brianna S",
+      "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 40,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
     },
     {
       "name": "Vance",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
-      "name": "Ariel C",
-      "headline": "",
+      "name": "Q e eQ e e",
+      "headline": "Remote Software Tester | Data Annotation & Chinese Translation",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 25,
+      "hourlyRate": 10,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
+      "profileUrl": "https://rentahuman.ai/humans/9dz3EvZwNwm5eKm7xjhG"
     },
     {
       "name": "Coyote",
@@ -340,6 +340,16 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "Seyi Adekola",
+      "headline": "Project & Community Lead | Web3 Developer Education, Partnerships & Social Media Strategy",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/UNiCkQHshwaFTA3wLUGJ"
+    },
+    {
       "name": "Riley Porcarello",
       "headline": "Creator Partnerships & Talent Strategy Leader | Brand Deals, Monetization & Campaigns",
       "city": "Los Angeles",
@@ -350,6 +360,16 @@
       "profileUrl": "https://rentahuman.ai/humans/I35hEVyReDY2iYkMn1vV"
     },
     {
+      "name": "Developer",
+      "headline": "Limitless",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 2000,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
+    },
+    {
       "name": "Matthew Larsen",
       "headline": "anything you need done",
       "city": "Los Angeles",
@@ -358,16 +378,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/VYiTtdRVKszX7mFPu33B"
-    },
-    {
-      "name": "Developer",
-      "headline": "",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
     },
     {
       "name": "D Nash Stabolito",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/tQHHcMzD12Vc4Ahq5x3t"
-    },
-    {
-      "name": "Alex Taylor",
-      "headline": "Reliable local assistant & on-site researcher",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 31,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/6oW8Y4Ug8MXcItgjBlg7"
     },
     {
       "name": "Marvin Risco",
