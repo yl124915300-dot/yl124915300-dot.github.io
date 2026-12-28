@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-27T22:05:00+00:00",
+  "checkedAt": "2026-12-28T05:59:00+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Reverthon Santos",
+      "headline": "Process & Verification Specialist | Power Platform, Automation & Audit",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 25.5,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/pWQ9yVLrrTJVYo9T5vcQ"
     },
     {
       "name": "abed",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/MEJiGSIiqLPclDdaWKKw"
-    },
-    {
-      "name": "James Taylor",
-      "headline": "Detail-oriented field verification & photography specialist",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 32,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/PxdngquBMTn2L79El2DE"
     },
     {
       "name": "Clifford Peek",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
-      "name": "Andrea",
-      "headline": "Operational Support Specialist | AI Testing, Event Logistics & Customer Service",
+      "name": "Ariel C",
+      "headline": "",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 20,
+      "hourlyRate": 25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/h4ERVI2ebMkDMnjCokYp"
+      "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
     },
     {
       "name": "Coyote",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "Riley Porcarello",
+      "headline": "Creator Partnerships & Talent Strategy Leader | Brand Deals, Monetization & Campaigns",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/I35hEVyReDY2iYkMn1vV"
     },
     {
       "name": "Matthew Larsen",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/6oW8Y4Ug8MXcItgjBlg7"
-    },
-    {
-      "name": "Alex Wilson",
-      "headline": "Fast, punctual & communicative personal assistant",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 26,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/GI7zX3wSfgcguSai6lwl"
     },
     {
       "name": "Marvin Risco",
