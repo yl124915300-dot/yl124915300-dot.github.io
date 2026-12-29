@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-29T01:45:28+00:00",
+  "checkedAt": "2026-12-29T14:53:49+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "常zd",
+      "headline": "Java Backend Developer | Spring Boot, Redis, MySQL & RabbitMQ",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Lo0hublZCApdcYYcr52c"
+    },
+    {
+      "name": "nico",
+      "headline": "Freelance Production Coordinator | Fashion, Beauty & Commercial Photo Shoots",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/nwolzjs5puP9A6fvUDj1"
     },
     {
       "name": "Wushi",
@@ -160,26 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/P35oHhFZt9HStv62SRO0"
     },
     {
-      "name": "Cristian Aguirre",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
-    },
-    {
-      "name": "Fathur Romadlan",
-      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 13,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -248,16 +248,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/ezOT2UciLoZPreFtVAVL"
-    },
-    {
-      "name": "Edward James",
-      "headline": "",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Jc0Zdf3mCCpi8y7fcWnf"
     },
     {
       "name": "cristina j",
@@ -330,6 +320,16 @@
       "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
     },
     {
+      "name": "Michael Valdes",
+      "headline": "Product Solution Architect | Clinical Trial Software & AI Workflows",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/ufjHCaxaHGPDIYUaKdv4"
+    },
+    {
       "name": "Coyote",
       "headline": "Creative AI-native artist & producer",
       "city": "Los Angeles",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "Developer",
+      "headline": "Limitless",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 2000,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
     },
     {
       "name": "Matthew Larsen",
@@ -368,16 +378,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/I35hEVyReDY2iYkMn1vV"
-    },
-    {
-      "name": "Developer",
-      "headline": "Limitless",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 2000,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
     },
     {
       "name": "D Nash Stabolito",
@@ -910,16 +910,6 @@
       "profileUrl": "https://rentahuman.ai/humans/PNRpdlhETxETwpFLAVUG"
     },
     {
-      "name": "Ruth C",
-      "headline": "QA & Performance Test Engineer | 7+ Years | LoadRunner, Mobile & Telecom Testing",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/wiJeiUlf8Ggdh9Frbc6N"
-    },
-    {
       "name": "Phan Phoansatya",
       "headline": "Legal Research Assistant | Commercial Arbitration, Policy Writing & Project Coordination",
       "city": "Singapore",
@@ -928,6 +918,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/gvuw5gOfHTfOuSoZPFCo"
+    },
+    {
+      "name": "John Mack",
+      "headline": "",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/XjBvvWD3bCOSItAQ73OC"
     }
   ],
   "errors": []
