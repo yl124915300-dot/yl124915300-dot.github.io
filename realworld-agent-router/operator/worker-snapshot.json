@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-29T14:53:49+00:00",
+  "checkedAt": "2026-12-29T23:25:49+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Cristian Aguirre",
+      "headline": "",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
+    },
+    {
+      "name": "Brian McFarland",
+      "headline": "Enterprise Sales & Business Development Leader | Digital Advertising & Strategic Partnerships",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/gbL0y6XsXDVYDw8NWYKS"
     },
     {
       "name": "常zd",
@@ -158,26 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
-    },
-    {
-      "name": "Steve McDowall",
-      "headline": "Broadcast & Media Engineer, AI-Augmented Automation, Avid & Telestream Expert | 25+ Years Experience",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/NhtcxcrbQHXOVwrPqt9p"
-    },
-    {
-      "name": "Stephen Cacour",
-      "headline": "Music Producer & Recording Engineer | Logic Pro, Vocal & Live Band Recording",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/P35oHhFZt9HStv62SRO0"
     },
     {
       "name": "Clifford Peek",
@@ -310,6 +310,16 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
+      "name": "J",
+      "headline": "Forklift-Certified Warehouse Associate | Field Interviewing & Equipment Maintenance",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/9ZL7WwoRwfxf3UusmQRG"
+    },
+    {
       "name": "Ariel C",
       "headline": "",
       "city": "San Francisco",
@@ -320,16 +330,6 @@
       "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
     },
     {
-      "name": "Michael Valdes",
-      "headline": "Product Solution Architect | Clinical Trial Software & AI Workflows",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/ufjHCaxaHGPDIYUaKdv4"
-    },
-    {
       "name": "Coyote",
       "headline": "Creative AI-native artist & producer",
       "city": "Los Angeles",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "Riley Porcarello",
+      "headline": "Creator Partnerships & Talent Strategy Leader | Brand Deals, Monetization & Campaigns",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/I35hEVyReDY2iYkMn1vV"
     },
     {
       "name": "Developer",
@@ -368,16 +378,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/UNiCkQHshwaFTA3wLUGJ"
-    },
-    {
-      "name": "Riley Porcarello",
-      "headline": "Creator Partnerships & Talent Strategy Leader | Brand Deals, Monetization & Campaigns",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/I35hEVyReDY2iYkMn1vV"
     },
     {
       "name": "D Nash Stabolito",
@@ -640,6 +640,16 @@
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
     },
     {
+      "name": "Sha",
+      "headline": "Quantitative Risk Analyst | Multi-Asset Portfolio & Investment Risk",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/iBdLMxLZ9rKZyaMxgV0z"
+    },
+    {
       "name": "Ukpong Godwin",
       "headline": "Software Developer | Python & JavaScript | Code Review, Debugging & Data QA",
       "city": "London",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/J0RgZ7iWfX0WHhpk3kzG"
-    },
-    {
-      "name": "Olivia Taylor",
-      "headline": "Reliable local assistant & on-site researcher",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 36,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/gkoHNqOo9OwQwJz7IRAM"
     },
     {
       "name": "LEIYUN LAU",
@@ -920,14 +920,14 @@
       "profileUrl": "https://rentahuman.ai/humans/gvuw5gOfHTfOuSoZPFCo"
     },
     {
-      "name": "John Mack",
+      "name": "普通人雪龙",
       "headline": "",
       "city": "Singapore",
       "country": "SG",
       "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/XjBvvWD3bCOSItAQ73OC"
+      "profileUrl": "https://rentahuman.ai/humans/c0egOWUpinfFKmOhr4bp"
     }
   ],
   "errors": []
