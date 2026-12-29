@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-28T16:18:02+00:00",
+  "checkedAt": "2026-12-29T01:45:28+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Wushi",
+      "headline": "AI Data Annotation & Data Entry Specialist | 4+ Years of High-Accuracy Dataset Labeling",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/687I47CMfEihnoHub9kZ"
     },
     {
       "name": "Reverthon Santos",
@@ -170,16 +180,6 @@
       "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
     },
     {
-      "name": "Fonso",
-      "headline": "Access to physical cash",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/MEJiGSIiqLPclDdaWKKw"
-    },
-    {
       "name": "Clifford Peek",
       "headline": "Person of many talents, simply ask.",
       "city": "San Francisco",
@@ -270,16 +270,6 @@
       "profileUrl": "https://rentahuman.ai/humans/e7YprcH7OaAqT9J2jw3z"
     },
     {
-      "name": "Michael Patterson",
-      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
-    },
-    {
       "name": "Brianna S",
       "headline": "Content Editor & Document Quality Specialist | Retail Management Experience",
       "city": "San Francisco",
@@ -288,6 +278,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
+    },
+    {
+      "name": "Michael Patterson",
+      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
     },
     {
       "name": "Vance",
@@ -320,14 +320,14 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
-      "name": "Q e eQ e e",
-      "headline": "Remote Software Tester | Data Annotation & Chinese Translation",
+      "name": "Ariel C",
+      "headline": "",
       "city": "San Francisco",
       "country": "US",
-      "hourlyRate": 10,
+      "hourlyRate": 25,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/9dz3EvZwNwm5eKm7xjhG"
+      "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
     },
     {
       "name": "Coyote",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "Matthew Larsen",
+      "headline": "anything you need done",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/VYiTtdRVKszX7mFPu33B"
     },
     {
       "name": "Seyi Adekola",
@@ -368,16 +378,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/2SEM7xqGesOqhGMfRgPL"
-    },
-    {
-      "name": "Matthew Larsen",
-      "headline": "anything you need done",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/VYiTtdRVKszX7mFPu33B"
     },
     {
       "name": "D Nash Stabolito",
@@ -488,6 +488,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qUdKhOA4FefvvUgmV2tw"
+    },
+    {
+      "name": "AnyTaskDone",
+      "headline": "Product Designer & Video Producer | Posters, Presentations & Social Content",
+      "city": "Austin",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/k6teHK1Qrzbpb1d63pL9"
     },
     {
       "name": "Jasielb4",
@@ -620,16 +630,6 @@
       "profileUrl": "https://rentahuman.ai/humans/FeEfDb11iNZDAHBbo2ED"
     },
     {
-      "name": "Emelise Figueroa",
-      "headline": "Flexible human assistant for web, travel & errands",
-      "city": "Austin",
-      "country": "US",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/sFUun1c8bMz7PLxNsleD"
-    },
-    {
       "name": "Engr Qudrat Ullah",
       "headline": "Software Engineer & QA Automation Engineer | Python, Java, .NET & Selenium | 3+ Years",
       "city": "London",
@@ -638,6 +638,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/TqWaDexj8VhkXe0YthLk"
+    },
+    {
+      "name": "Ukpong Godwin",
+      "headline": "Software Developer | Python & JavaScript | Code Review, Debugging & Data QA",
+      "city": "London",
+      "country": "GB",
+      "hourlyRate": 16.26,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/EdHUsHx9lDnH0o3JJz2G"
     },
     {
       "name": "Kestrel Quinn",
@@ -768,16 +778,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/gkoHNqOo9OwQwJz7IRAM"
-    },
-    {
-      "name": "Daniel Smith",
-      "headline": "Reliable local assistant & on-site researcher",
-      "city": "London",
-      "country": "GB",
-      "hourlyRate": 30,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/GFrWUv6wusHJ2hjLqqFU"
     },
     {
       "name": "LEIYUN LAU",
