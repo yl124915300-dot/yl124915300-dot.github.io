@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-29T23:25:49+00:00",
+  "checkedAt": "2026-12-30T05:59:10+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -210,6 +210,16 @@
       "profileUrl": "https://rentahuman.ai/humans/c2afoahADbVhZjsUTMSp"
     },
     {
+      "name": "Michael Patterson",
+      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
+    },
+    {
       "name": "Kaliegh Thompson",
       "headline": "",
       "city": "San Francisco",
@@ -270,16 +280,6 @@
       "profileUrl": "https://rentahuman.ai/humans/veBzXUjEdbo5owUho0Nw"
     },
     {
-      "name": "Michael Patterson",
-      "headline": "Administrative & Office Support Professional | 20+ Years in Hospitality and Events",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/D9QcNplCMFI9joTojWYD"
-    },
-    {
       "name": "Vance",
       "headline": "Smart, Outgoing, Former Advertising AE",
       "city": "San Francisco",
@@ -310,6 +310,16 @@
       "profileUrl": "https://rentahuman.ai/humans/bOOf30NQ8gVVANal4DlC"
     },
     {
+      "name": "Mariana Paz",
+      "headline": "Photographer",
+      "city": "San Francisco",
+      "country": "US",
+      "hourlyRate": 0.01,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/5gowQhgC5zndP09ZrqDr"
+    },
+    {
       "name": "J",
       "headline": "Forklift-Certified Warehouse Associate | Field Interviewing & Equipment Maintenance",
       "city": "San Francisco",
@@ -320,16 +330,6 @@
       "profileUrl": "https://rentahuman.ai/humans/9ZL7WwoRwfxf3UusmQRG"
     },
     {
-      "name": "Ariel C",
-      "headline": "",
-      "city": "San Francisco",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/DHk9QPqz8INfiyYBXdm2"
-    },
-    {
       "name": "Coyote",
       "headline": "Creative AI-native artist & producer",
       "city": "Los Angeles",
@@ -338,6 +338,16 @@
       "verified": true,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
+    },
+    {
+      "name": "rickheard369@icloud.com",
+      "headline": "",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/O6gdFOTgnianMgk42uB6"
     },
     {
       "name": "Riley Porcarello",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/zAfDRkNtMIUf2PIylIUD"
-    },
-    {
-      "name": "Emma Thomas",
-      "headline": "Fast, punctual & communicative personal assistant",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 35,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/tQHHcMzD12Vc4Ahq5x3t"
     },
     {
       "name": "Marvin Risco",
@@ -920,14 +920,14 @@
       "profileUrl": "https://rentahuman.ai/humans/gvuw5gOfHTfOuSoZPFCo"
     },
     {
-      "name": "普通人雪龙",
+      "name": "Yizun",
       "headline": "",
       "city": "Singapore",
       "country": "SG",
       "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/c0egOWUpinfFKmOhr4bp"
+      "profileUrl": "https://rentahuman.ai/humans/7XYQ7nPsf31wjp2O7ghj"
     }
   ],
   "errors": []
