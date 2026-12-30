@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-30T14:02:42+00:00",
+  "checkedAt": "2026-12-30T23:29:44+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,26 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Victor Hugo Sanchez Ponce",
+      "headline": "Especialista en logística de última milla | Gestión de flotas, operaciones y atención al cliente",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/jQ5wmRaAqdH3I80puWlW"
+    },
+    {
+      "name": "Jeanoel Manguing",
+      "headline": "Quantity Surveyor | Advanced AutoCAD Drafting, Cost Estimation & Manual QA",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/M0Pu02tleV0G8IB9MzKl"
     },
     {
       "name": "Cristian Aguirre",
@@ -158,26 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/wD6rjtxbdmTDaLjGDoKE"
-    },
-    {
-      "name": "Zachary Wood",
-      "headline": "Strong, reliable and personable.",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
-    },
-    {
-      "name": "Gachy ultimo",
-      "headline": "Finance & Economics Student | Financial Analysis, Modeling & Data Research",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/jZEcxqOFlMhblgJMydE2"
     },
     {
       "name": "Clifford Peek",
@@ -340,16 +340,6 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
-      "name": "rickheard369@icloud.com",
-      "headline": "",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/O6gdFOTgnianMgk42uB6"
-    },
-    {
       "name": "Riley Porcarello",
       "headline": "Creator Partnerships & Talent Strategy Leader | Brand Deals, Monetization & Campaigns",
       "city": "Los Angeles",
@@ -358,6 +348,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/I35hEVyReDY2iYkMn1vV"
+    },
+    {
+      "name": "rickheard369@icloud.com",
+      "headline": "",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/O6gdFOTgnianMgk42uB6"
     },
     {
       "name": "Developer",
@@ -910,6 +910,16 @@
       "profileUrl": "https://rentahuman.ai/humans/PNRpdlhETxETwpFLAVUG"
     },
     {
+      "name": "No life Nogame",
+      "headline": "",
+      "city": "Singapore",
+      "country": "SG",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/ExjMmPBc4g0Nrn9Osc6V"
+    },
+    {
       "name": "ia l",
       "headline": "",
       "city": "Singapore",
@@ -918,16 +928,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/j3gXD9TWgLz4LpM1FPkJ"
-    },
-    {
-      "name": "Yizun",
-      "headline": "",
-      "city": "Singapore",
-      "country": "SG",
-      "hourlyRate": 50,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/7XYQ7nPsf31wjp2O7ghj"
     }
   ],
   "errors": []
