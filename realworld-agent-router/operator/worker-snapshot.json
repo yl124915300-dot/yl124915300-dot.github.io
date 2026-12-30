@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-30T05:59:10+00:00",
+  "checkedAt": "2026-12-30T14:02:42+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -58,6 +58,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/4tqCvC7agFJEvBc9vEB2"
+    },
+    {
+      "name": "Henry",
+      "headline": "Retail & Merchandising Analyst | Market Research, Sales Reporting & AI Automation",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/oYdtsoQa6LKJ8paaUdxK"
     },
     {
       "name": "Brian McFarland",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/jZEcxqOFlMhblgJMydE2"
-    },
-    {
-      "name": "Stan N.",
-      "headline": "",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 12,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/iR4U9a8xC9WjdWACCkpj"
     },
     {
       "name": "Clifford Peek",
@@ -910,14 +910,14 @@
       "profileUrl": "https://rentahuman.ai/humans/PNRpdlhETxETwpFLAVUG"
     },
     {
-      "name": "Phan Phoansatya",
-      "headline": "Legal Research Assistant | Commercial Arbitration, Policy Writing & Project Coordination",
+      "name": "ia l",
+      "headline": "",
       "city": "Singapore",
       "country": "SG",
       "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/gvuw5gOfHTfOuSoZPFCo"
+      "profileUrl": "https://rentahuman.ai/humans/j3gXD9TWgLz4LpM1FPkJ"
     },
     {
       "name": "Yizun",
