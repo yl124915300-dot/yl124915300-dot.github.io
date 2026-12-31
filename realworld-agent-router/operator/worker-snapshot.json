@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-31T14:18:16+00:00",
+  "checkedAt": "2026-12-31T23:25:25+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Zachary Wood",
+      "headline": "Strong, reliable and personable.",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/vz0GfPiIa7FSUnIKDOSy"
     },
     {
       "name": "ham god",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/UPTpckcU6sMmSTNcWTgv"
-    },
-    {
-      "name": "Adham Hassouna",
-      "headline": "Marketing Project Manager | Account Management & Campaign Coordination",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/gTfGLbDsmDyq5DQwC9Jg"
     },
     {
       "name": "Clifford Peek",
