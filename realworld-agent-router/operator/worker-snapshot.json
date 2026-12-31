@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-30T23:29:44+00:00",
+  "checkedAt": "2026-12-31T06:00:07+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "Fathur Romadlan",
+      "headline": "Virtual Assistant | Excel Data Entry, Customer Support & Social Media Admin",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 13,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0KU0HlRd64dAbgASl9oS"
     },
     {
       "name": "Victor Hugo Sanchez Ponce",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/u2o2kc5maJVzMZINga4h"
-    },
-    {
-      "name": "tenzin norphel",
-      "headline": "Historical Researcher & Writer | Archival Research, Education Support & Outreach",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/wD6rjtxbdmTDaLjGDoKE"
     },
     {
       "name": "Clifford Peek",
@@ -340,6 +340,46 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "Qirui Liu",
+      "headline": "Freelance UX Designer & Project Coordinator | Mobile and Responsive Web",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/c1t4OfQGeSLw1evweqVN"
+    },
+    {
+      "name": "Jason Aron",
+      "headline": "AI应用与工程技术支持 | 专利技术写作、数字化工作流与技术制图",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/TtQT9snXrHlQryLrDT3M"
+    },
+    {
+      "name": "Miguel Vivas",
+      "headline": "Jack of all trades",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 50,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/ODxZsEszPS4c8Kv9QVD8"
+    },
+    {
+      "name": "Kimberly Ross",
+      "headline": "",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 20,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/Tw0dOrQ2ZAzrdJx5gRPi"
+    },
+    {
       "name": "Riley Porcarello",
       "headline": "Creator Partnerships & Talent Strategy Leader | Brand Deals, Monetization & Campaigns",
       "city": "Los Angeles",
@@ -438,46 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/3Eb4DxHZklMLT1a0xSfi"
-    },
-    {
-      "name": "Emma Taylor",
-      "headline": "Hardware setup, line waiting and local errands specialist",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 20,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/xdEivXvs5cTjBLPfrYDv"
-    },
-    {
-      "name": "Daniel Johnson",
-      "headline": "On-demand IRL tasks, pickups and site inspections",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 39,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/sqQ7Z5XNk7qOv5OWDciU"
-    },
-    {
-      "name": "Sophia Johnson",
-      "headline": "Personal courier, errands & physical task solver",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 16,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/s60kpZes5Lo0REyZFArL"
-    },
-    {
-      "name": "Emma Brown",
-      "headline": "Personal courier, errands & physical task solver",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/zAfDRkNtMIUf2PIylIUD"
     },
     {
       "name": "Marvin Risco",
@@ -910,24 +910,24 @@
       "profileUrl": "https://rentahuman.ai/humans/PNRpdlhETxETwpFLAVUG"
     },
     {
-      "name": "No life Nogame",
+      "name": "sean",
       "headline": "",
       "city": "Singapore",
       "country": "SG",
       "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/ExjMmPBc4g0Nrn9Osc6V"
+      "profileUrl": "https://rentahuman.ai/humans/Ir0109s8WUEIBBk9oJxL"
     },
     {
-      "name": "ia l",
+      "name": "zh l",
       "headline": "",
       "city": "Singapore",
       "country": "SG",
       "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/j3gXD9TWgLz4LpM1FPkJ"
+      "profileUrl": "https://rentahuman.ai/humans/PFzFpyyFMfeLN2I6J4mk"
     }
   ],
   "errors": []
