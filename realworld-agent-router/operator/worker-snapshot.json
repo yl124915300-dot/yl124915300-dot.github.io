@@ -1,6 +1,6 @@
 {
   "source": "https://rentahuman.ai/api/humans",
-  "checkedAt": "2026-12-31T06:00:07+00:00",
+  "checkedAt": "2026-12-31T14:18:16+00:00",
   "disclaimer": "Self-reported public marketplace profiles. Not verified worker availability, identity, eligibility or bookings.",
   "cities": [
     {
@@ -48,6 +48,16 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/qpavgzn85anLMJ4fCfFl"
+    },
+    {
+      "name": "ham god",
+      "headline": "Machine Learning Intern | Python, Data Analysis & AI Prototyping",
+      "city": "New York",
+      "country": "US",
+      "hourlyRate": 7.25,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/u2o2kc5maJVzMZINga4h"
     },
     {
       "name": "Fathur Romadlan",
@@ -168,16 +178,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/gTfGLbDsmDyq5DQwC9Jg"
-    },
-    {
-      "name": "ham god",
-      "headline": "Machine Learning Intern | Python, Data Analysis & AI Prototyping",
-      "city": "New York",
-      "country": "US",
-      "hourlyRate": 7.25,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/u2o2kc5maJVzMZINga4h"
     },
     {
       "name": "Clifford Peek",
@@ -340,6 +340,16 @@
       "profileUrl": "https://rentahuman.ai/humans/xvl471QXCJdKrgoBF0YC"
     },
     {
+      "name": "jackniu",
+      "headline": "Remote Research, Writing & Data Organization | Mandarin Chinese",
+      "city": "Los Angeles",
+      "country": "US",
+      "hourlyRate": 12,
+      "verified": false,
+      "availableListed": true,
+      "profileUrl": "https://rentahuman.ai/humans/0BpqWeDq5oFxE4FzTeZR"
+    },
+    {
       "name": "Qirui Liu",
       "headline": "Freelance UX Designer & Project Coordinator | Mobile and Responsive Web",
       "city": "Los Angeles",
@@ -468,16 +478,6 @@
       "verified": false,
       "availableListed": true,
       "profileUrl": "https://rentahuman.ai/humans/4iq4ZnrR4ttYsNVkn3Za"
-    },
-    {
-      "name": "Emma Smith",
-      "headline": "Fast, punctual & communicative personal assistant",
-      "city": "Los Angeles",
-      "country": "US",
-      "hourlyRate": 29,
-      "verified": false,
-      "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/3Eb4DxHZklMLT1a0xSfi"
     },
     {
       "name": "Marvin Risco",
@@ -910,24 +910,24 @@
       "profileUrl": "https://rentahuman.ai/humans/PNRpdlhETxETwpFLAVUG"
     },
     {
-      "name": "sean",
+      "name": "lll",
       "headline": "",
       "city": "Singapore",
       "country": "SG",
       "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/Ir0109s8WUEIBBk9oJxL"
+      "profileUrl": "https://rentahuman.ai/humans/EFD0llEVUnUEQwmnlvOB"
     },
     {
-      "name": "zh l",
+      "name": "Asher",
       "headline": "",
       "city": "Singapore",
       "country": "SG",
       "hourlyRate": 50,
       "verified": false,
       "availableListed": true,
-      "profileUrl": "https://rentahuman.ai/humans/PFzFpyyFMfeLN2I6J4mk"
+      "profileUrl": "https://rentahuman.ai/humans/DbwjK87wP6VO028BAwz3"
     }
   ],
   "errors": []
